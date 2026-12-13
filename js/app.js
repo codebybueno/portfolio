@@ -93,10 +93,17 @@ const FALLBACK_DATA = {
 
 let allProjects = [];
 let activeFilter = "all";
+let portfolioGeneratedAt = "";
 
 /* =========================================================
    UTILITÁRIOS
    ========================================================= */
+function withCacheBuster(url, version) {
+  if (!url || !version) return url;
+  const sep = url.includes("?") ? "&" : "?";
+  return `${url}${sep}v=${encodeURIComponent(version)}`;
+}
+
 function escapeHtml(text) {
   if (!text) return "";
   return String(text)
@@ -297,9 +304,11 @@ function createProjectCard(project) {
 
     ${updatesHtml}
 
-    <a href="${escapeHtml(project.url)}" target="_blank" rel="noopener noreferrer" class="${ctaClass}">
-      ${ctaLabel}
-    </a>
+    ${
+      project.url
+        ? `<a href="${escapeHtml(project.url)}" target="_blank" rel="noopener noreferrer" class="${ctaClass}">${ctaLabel}</a>`
+        : `<span class="card-cta" style="opacity:0.6;cursor:default;">🔒 Demonstração sob consulta</span>`
+    }
   `;
 
   const imgEl = card.querySelector(".preview-img");
@@ -317,17 +326,18 @@ function createProjectCard(project) {
 
   function loadPreview(view) {
     currentView = view;
-    const url = view === "pc" ? project.img_pc : project.img_mobile;
+    const rawUrl = view === "pc" ? project.img_pc : project.img_mobile;
 
-    if (!url) {
+    if (!rawUrl) {
       showFallback();
       return;
     }
 
+    const version = project.updated_at || portfolioGeneratedAt;
     fallbackEl.hidden = true;
     imgEl.hidden = false;
     zoomHint.hidden = false;
-    imgEl.src = url;
+    imgEl.src = withCacheBuster(rawUrl, version);
   }
 
   imgEl.addEventListener("error", showFallback);
@@ -430,6 +440,7 @@ async function loadPortfolioData() {
     console.warn("Usando lista local de projetos (fallback):", err);
   }
 
+  portfolioGeneratedAt = data.generated_at || "";
   allProjects = data.projects;
   updateFilterCounts();
   renderProjects();
