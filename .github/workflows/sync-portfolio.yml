@@ -1,0 +1,42 @@
+name: Sincronizar Projetos do Portfólio
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [project-updated]
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Atualizar data/projects.json
+        env:
+          GITHUB_USER: codebybueno
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PORTFOLIO_TOKEN: ${{ secrets.PORTFOLIO_TOKEN }}
+        run: python scripts/sync_projects.py
+
+      - name: Commitar se houver mudanças
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if [[ -n $(git status --porcelain data/projects.json) ]]; then
+            git add data/projects.json
+            git commit -m "chore: sincroniza projetos e atualizações automaticamente"
+            git push
+          else
+            echo "Nenhuma alteração detectada."
+          fi

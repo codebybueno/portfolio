@@ -2,600 +2,199 @@
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f172a" id="theme-color-meta" />
     <title>Portfólio | Análise de Sistemas & Python</title>
+    <meta
+      name="description"
+      content="Sistemas práticos e automações em Python e Streamlit desenvolvidos para a rotina da CME e do ambiente hospitalar."
+    />
 
-    <!-- Inclusão dos estilos do Stlite (permite rodar Streamlit diretamente no navegador via WebAssembly) -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/mountable@0.73.0/build/stlite.css" />
+    <!-- Open Graph (Prévia para WhatsApp, LinkedIn e redes sociais) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://codebybueno.com.br/" />
+    <meta property="og:title" content="Portfólio | Análise de Sistemas & Python" />
+    <meta
+      property="og:description"
+      content="Automações e sistemas práticos voltados para a rotina da CME e do hospital."
+    />
 
-    <style>
-      /* =========================================================
-         ESTILOS DO LOADER INICIAL (Tela de carregamento do Stlite)
-         ========================================================= */
-      #custom-loader {
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100vw;
-        height: 100vh;
-        background-color: #0f172a;
-        color: #f8fafc;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        z-index: 999999;
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-        text-align: center;
-        padding: 20px;
-        box-sizing: border-box;
-      }
+    <!-- Detecta o tema antes do CSS carregar (evita piscar a cor errada) -->
+    <script>
+      (function () {
+        const saved = localStorage.getItem("portfolio-theme");
+        const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        const theme = saved || (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+        const meta = document.getElementById("theme-color-meta");
+        if (meta) meta.setAttribute("content", theme === "dark" ? "#0f172a" : "#f8fafc");
+      })();
+    </script>
 
-      /* Animação do Spinner circular de carregamento */
-      .spinner {
-        width: 44px;
-        height: 44px;
-        border: 4px solid rgba(56, 189, 248, 0.15);
-        border-left-color: #38bdf8;
-        border-radius: 50%;
-        animation: spin 0.9s linear infinite;
-        margin-bottom: 16px;
-      }
-
-      @keyframes spin {
-        0% { transform: rotate(0deg); }
-        100% { transform: rotate(360deg); }
-      }
-
-      .loader-title {
-        font-size: 1.2rem;
-        font-weight: 600;
-        color: #f8fafc;
-        margin: 0 0 6px 0;
-      }
-
-      .loader-text {
-        font-size: 0.85rem;
-        color: #94a3b8;
-        max-width: 280px;
-        margin: 0;
-        line-height: 1.4;
-      }
-    </style>
+    <link rel="stylesheet" href="./css/style.css" />
   </head>
-  <body style="margin: 0; background-color: #0f172a;">
+  <body>
+    <!-- Barra Superior Fixa -->
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a href="#" class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>codebybueno</span>
+        </a>
 
-    <!-- Elemento visual do Loader antes do Streamlit iniciar -->
-    <div id="custom-loader">
-      <div class="spinner"></div>
-      <h2 class="loader-title">Carregando Portfólio...</h2>
-      <p class="loader-text">Inicializando ambiente Python no seu navegador.</p>
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="Alternar tema claro ou escuro"
+        >
+          <span id="theme-icon" aria-hidden="true">🌙</span>
+          <span id="theme-label">Escuro</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Cabeçalho / Hero -->
+      <section class="hero">
+        <h1>Olá! Bem-vindo ao meu portfólio</h1>
+        <p class="hero-subtitle">
+          Formado em Análise e Desenvolvimento de Sistemas. Uso Python e Streamlit para criar
+          automações e sistemas práticos voltados para a rotina da CME (Central de Material e
+          Esterilização) e do hospital.
+        </p>
+      </section>
+
+      <hr class="divider" />
+
+      <!-- Sobre -->
+      <section class="about">
+        <h2>👋 Sobre este espaço</h2>
+        <p>
+          Embora não atue formalmente na equipe de TI, sempre gostei de colocar a mão na massa para
+          resolver problemas reais da rotina de trabalho. Estes são alguns dos sistemas que
+          desenvolvi por conta própria para otimizar processos internos.
+        </p>
+
+        <div class="info-box" role="note">
+          🔒 <strong>Aviso de Acesso:</strong> Aplicações internas exigem login.
+          <strong>Gerador ZPL</strong> e <strong>DocFlow</strong> estão abertos para testes.
+        </div>
+      </section>
+
+      <!-- Barra de Filtros Rápidos -->
+      <section class="filters-section" aria-label="Filtrar projetos">
+        <div class="filter-bar" id="filter-bar">
+          <button type="button" class="filter-btn active" data-filter="all">
+            Todos <span class="filter-count" id="count-all">0</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="producao">
+            🚀 Em Produção <span class="filter-count" id="count-producao">0</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="desenvolvimento">
+            🚧 Em Desenvolvimento <span class="filter-count" id="count-desenvolvimento">0</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="livre">
+            🌐 Acesso Livre <span class="filter-count" id="count-livre">0</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Seção 1: Projetos em Produção -->
+      <section class="projects-section" id="section-producao">
+        <h2 class="section-title">🚀 Projetos Concluídos (Em Produção)</h2>
+        <div class="projects-grid" id="grid-producao"></div>
+      </section>
+
+      <hr class="divider" id="divider-sections" />
+
+      <!-- Seção 2: Projetos em Desenvolvimento -->
+      <section class="projects-section" id="section-desenvolvimento">
+        <h2 class="section-title">🚧 Projetos em Desenvolvimento</h2>
+        <div class="projects-grid" id="grid-desenvolvimento"></div>
+      </section>
+
+      <!-- Estado vazio para filtros -->
+      <p class="empty-state" id="empty-state" hidden>
+        Nenhum projeto encontrado para este filtro.
+      </p>
+
+      <hr class="divider" />
+
+      <!-- Formação & Filosofia -->
+      <section class="philosophy">
+        <h2>📚 Minha Formação &amp; Filosofia</h2>
+        <ul class="bullet-list">
+          <li><strong>Graduação:</strong> Análise e Desenvolvimento de Sistemas.</li>
+          <li>
+            <strong>Abordagem:</strong> Foco total em utilidade prática e resolução de gargalos
+            operacionais na área da saúde.
+          </li>
+        </ul>
+      </section>
+
+      <hr class="divider" />
+
+      <!-- Rodapé / Contato -->
+      <footer class="footer">
+        <p class="footer-note">Deseja uma demonstração dos sistemas restritos?</p>
+        <a
+          href="https://wa.me/5511970967963"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-link"
+        >
+          💬 Solicitar Demonstração / Contato
+        </a>
+        <p class="sync-info" id="sync-info"></p>
+      </footer>
+    </main>
+
+    <!-- Lightbox Nativo (Visualização em Tela Cheia sem cortes) -->
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-labelledby="lightbox-caption"
+    >
+      <div class="lightbox-content">
+        <div class="lightbox-header">
+          <span id="lightbox-caption" class="lightbox-caption"></span>
+          <div class="lightbox-actions">
+            <a
+              id="lightbox-open-raw"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="lightbox-raw-link"
+              title="Abrir arquivo original em nova aba"
+            >
+              Original ↗
+            </a>
+            <button
+              type="button"
+              id="lightbox-close"
+              class="lightbox-close"
+              aria-label="Fechar imagem"
+            >
+              ✕
+            </button>
+          </div>
+        </div>
+        <div class="lightbox-body">
+          <img id="lightbox-img" src="" alt="Prévia ampliada do projeto" />
+        </div>
+      </div>
     </div>
 
-    <!-- Ponto onde a aplicação Streamlit via Stlite será injetada -->
-    <div id="root"></div>
+    <script src="./js/app.js" defer></script>
 
-    <!-- Script principal do Stlite -->
-    <script src="https://cdn.jsdelivr.net/npm/@stlite/mountable@0.73.0/build/stlite.js"></script>
-
-    <script>
-      /* Função para remover o loader suavemente assim que a app carregar */
-      function hideLoader() {
-        const loader = document.getElementById('custom-loader');
-        if (loader && loader.style.opacity !== '0') {
-          loader.style.opacity = '0';
-          loader.style.transition = 'opacity 0.4s ease';
-          setTimeout(() => {
-            if (loader) loader.style.display = 'none';
-          }, 400);
-        }
-      }
-
-      // Observa quando o componente '.stApp' aparece na DOM para ocultar o loader
-      const observer = new MutationObserver(() => {
-        if (document.querySelector('.stApp')) {
-          hideLoader();
-          observer.disconnect();
-        }
-      });
-      observer.observe(document.body, { childList: true, subtree: true });
-
-      // Fallback de segurança: oculta o loader após 7 segundos caso ocorra lentidão
-      setTimeout(hideLoader, 7000);
-
-      /* =========================================================
-         CONFIGURAÇÃO E EXECUÇÃO DO SCRIPT PYTHON (Streamlit App)
-         ========================================================= */
-      stlite.mount({
-        requirements: ["streamlit", "requests"],
-        entrypoint: "app.py",
-        files: {
-          "app.py": `
-import streamlit as st
-import requests
-
-# Configurações iniciais da página do Streamlit
-st.set_page_config(
-    page_title="Portfólio | Análise de Sistemas & Python",
-    page_icon="💡",
-    layout="centered"
-)
-
-# Gerenciamento de Estado: Inicializa o Tema (Escuro por padrão)
-if "theme_mode" not in st.session_state:
-    st.session_state.theme_mode = "🌙 Escuro"
-
-# Top Bar contendo o Seletor de Tema alinhado à direita
-col_space, col_toggle = st.columns([5, 2])
-with col_toggle:
-    theme_option = st.selectbox(
-        "Tema",
-        ["🌙 Escuro", "☀️ Claro"],
-        index=0 if st.session_state.theme_mode == "🌙 Escuro" else 1,
-        label_visibility="collapsed"
-    )
-    if theme_option != st.session_state.theme_mode:
-        st.session_state.theme_mode = theme_option
-        st.rerun()
-
-is_dark = st.session_state.theme_mode == "🌙 Escuro"
-
-# =========================================================
-# DESIGN TOKENS (Paleta de cores dinâmica baseada no tema)
-# =========================================================
-bg_color = "#0f172a" if is_dark else "#f8fafc"
-text_color = "#f8fafc" if is_dark else "#0f172a"
-card_bg = "#1e293b" if is_dark else "#ffffff"
-card_border = "#334155" if is_dark else "#e2e8f0"
-desc_color = "#cbd5e1" if is_dark else "#475569"
-sub_color = "#94a3b8" if is_dark else "#64748b"
-header_bg = "#0f172a" if is_dark else "#ffffff"
-
-# URL base do repositório no GitHub para buscar as imagens do portfólio
-RAW_BASE = "https://raw.githubusercontent.com/codebybueno/portfolio/main/assets/"
-
-IMAGES = {
-    "gapp": RAW_BASE + "gapp.jpg",
-    "gapp_mobile": RAW_BASE + "gapp_mobile.jpg",
-    "cmepedidos": RAW_BASE + "cmepedidos.jpg",
-    "cmepedidos_mobile": RAW_BASE + "cmepedidos_mobile.jpg",
-    "solicitacao": RAW_BASE + "solicitacao.jpg",
-    "solicitacao_mobile": RAW_BASE + "solicitacao_mobile.jpg",
-    "zpl": RAW_BASE + "zpl.jpg",
-    "zpl_mobile": RAW_BASE + "zpl_mobile.jpg",
-    "track": RAW_BASE + "track.jpg",
-    "track_mobile": RAW_BASE + "track_mobile.jpg",
-    "docflow": RAW_BASE + "docflow.jpg",
-    "docflow_mobile": RAW_BASE + "docflow_mobile.jpg",
-}
-
-# =========================================================
-# ESTILOS CSS CUSTOMIZADOS (Injetados via Streamlit Markdown)
-# =========================================================
-st.markdown(f"""
-    <style>
-    /* Estilização global da aplicação */
-    .stApp {{
-        background-color: {bg_color} !important;
-        color: {text_color} !important;
-    }}
-
-    [data-testid="stHeader"] {{
-        background-color: {header_bg} !important;
-    }}
-
-    .block-container {{
-        max-width: 960px !important;
-        padding-top: 4.5rem !important;
-        padding-bottom: 2rem !important;
-    }}
-    
-    h1 {{
-        font-size: 1.85rem !important;
-        font-weight: 700 !important;
-        letter-spacing: -0.02em;
-        line-height: 1.25 !important;
-        color: {text_color} !important;
-    }}
-    
-    h2, h3 {{
-        color: {text_color} !important;
-    }}
-
-    /* Seletor de tema responsivo (tamanho compacto fixo) */
-    [data-testid="stSelectbox"] {{
-        max-width: 150px !important;
-        margin-left: auto !important;
-    }}
-
-    /* Ajustes de tipografia e layout para telas menores (Mobile) */
-    @media (max-width: 768px) {{
-        h1 {{
-            font-size: 1.45rem !important;
-            line-height: 1.2 !important;
-        }}
-        h2, [data-testid="stSubheader"] h2 {{
-            font-size: 1.2rem !important;
-            line-height: 1.3 !important;
-        }}
-        h3, [data-testid="stSubheader"] h3, [data-testid="stMarkdownContainer"] h3 {{
-            font-size: 1.05rem !important;
-            line-height: 1.35 !important;
-            letter-spacing: -0.01em !important;
-        }}
-        [data-testid="stSelectbox"] {{
-            max-width: 130px !important;
-        }}
-    }}
-
-    /* Padronização dos Cards de Projetos via Flexbox (Garante alturas alinhadas) */
-    [data-testid="stVerticalBlock"] > div[style*="border"] {{
-        background-color: {card_bg} !important;
-        border: 1px solid {card_border} !important;
-        border-radius: 12px !important;
-        padding: 16px !important;
-        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, { "0.2" if is_dark else "0.05" });
-        box-sizing: border-box !important;
-        height: 100% !important;
-        min-height: 480px !important;
-        display: flex !important;
-        flex-direction: column !important;
-        justify-content: space-between !important;
-    }}
-
-    /* Caixa exibida caso a imagem remota não esteja disponível */
-    .img-fallback {{
-        height: 180px !important;
-        background-color: {bg_color};
-        border: 1px solid {card_border};
-        border-radius: 8px;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        color: {sub_color};
-        font-size: 0.8rem;
-        text-align: center;
-        padding: 10px;
-        box-sizing: border-box;
-        margin-bottom: 8px;
-    }}
-
-    /* Efeito de zoom e brilho suave ao passar o mouse nas imagens dos cards */
-    .card-img-link img:hover {{
-        filter: brightness(1.1) !important;
-        transform: scale(1.01);
-    }}
-    .card-img-link img {{
-        transition: transform 0.2s ease, filter 0.2s ease !important;
-    }}
-
-    /* Altura fixa para manter o alinhamento perfeito dos textos descritivos */
-    .card-desc {{
-        min-height: 65px;
-        font-size: 0.85rem;
-        color: {desc_color};
-        line-height: 1.45;
-        margin-top: 6px;
-        margin-bottom: 8px;
-    }}
-
-    /* Customização elegante das abas de visualização (PC / Mobile) */
-    .stTabs [data-baseweb="tab-list"] {{
-        gap: 6px;
-        margin-bottom: 6px;
-    }}
-
-    .stTabs [data-baseweb="tab"] {{
-        height: 28px;
-        background-color: {bg_color};
-        border-radius: 6px;
-        color: {sub_color};
-        font-size: 0.75rem;
-        font-weight: 600;
-        padding: 0px 8px;
-        border: 1px solid {card_border};
-    }}
-
-    .stTabs [aria-selected="true"] {{
-        background-color: #0284c7 !important;
-        color: #ffffff !important;
-        border-color: #38bdf8 !important;
-    }}
-
-    /* Estilização dos Badges de Status (Produção / Desenvolvimento / Restrito) */
-    .badge-container {{
-        display: flex !important;
-        flex-direction: row !important;
-        flex-wrap: wrap !important;
-        gap: 6px !important;
-        align-items: center !important;
-        margin-bottom: 8px !important;
-    }}
-
-    .badge-prod {{
-        background-color: rgba(34, 197, 94, 0.15);
-        color: #4ade80;
-        padding: 2px 6px;
-        border-radius: 12px;
-        font-size: 0.68rem;
-        font-weight: 600;
-        white-space: nowrap;
-    }}
-
-    .badge-dev {{
-        background-color: rgba(245, 158, 11, 0.15);
-        color: #fbbf24;
-        padding: 2px 6px;
-        border-radius: 12px;
-        font-size: 0.68rem;
-        font-weight: 600;
-        white-space: nowrap;
-    }}
-
-    .badge-lock {{
-        background-color: rgba(148, 163, 184, { "0.15" if is_dark else "0.2" });
-        color: { "#cbd5e1" if is_dark else "#475569" };
-        padding: 2px 6px;
-        border-radius: 12px;
-        font-size: 0.68rem;
-        font-weight: 600;
-        white-space: nowrap;
-    }}
-
-    .badge-public {{
-        background-color: rgba(56, 189, 248, 0.15);
-        color: { "#38bdf8" if is_dark else "#0284c7" };
-        padding: 2px 6px;
-        border-radius: 12px;
-        font-size: 0.68rem;
-        font-weight: 600;
-        white-space: nowrap;
-    }}
-
-    /* Padronização dos botões de redirecionamento */
-    .stLinkButton > a {{
-        background-color: #0284c7 !important;
-        color: #ffffff !important;
-        border: none !important;
-        border-radius: 8px !important;
-        font-weight: 600 !important;
-        width: 100%;
-        text-align: center;
-        transition: background-color 0.2s ease;
-    }}
-    .stLinkButton > a:hover {{
-        background-color: #0369a1 !important;
-    }}
-
-    /* Estilo do botão de contato no rodapé */
-    .contact-link {{
-        display: inline-block;
-        margin-top: 10px;
-        padding: 10px 20px;
-        background-color: {card_bg};
-        color: #38bdf8 !important;
-        border: 1px solid {card_border};
-        border-radius: 20px;
-        text-decoration: none !important;
-        font-size: 0.88rem;
-        font-weight: 600;
-        transition: all 0.2s ease;
-    }}
-    .contact-link:hover {{
-        background-color: {card_border};
-        color: #7dd3fc !important;
-        border-color: #38bdf8;
-    }}
-    
-    /* Caixa informativa de avisos */
-    .info-box {{
-        background-color: {card_bg};
-        border-left: 4px solid #38bdf8;
-        padding: 10px 14px;
-        border-radius: 0 8px 8px 0;
-        font-size: 0.85rem;
-        color: {desc_color};
-        margin: 15px 0;
-        line-height: 1.4;
-        border-top: 1px solid {card_border};
-        border-right: 1px solid {card_border};
-        border-bottom: 1px solid {card_border};
-    }}
-    </style>
-""", unsafe_allow_html=True)
-
-# =========================================================
-# FUNÇÕES UTILITÁRIAS (Validação de imagens e renderização)
-# =========================================================
-
-# Cache para validar se a URL da imagem responde corretamente (Evita lentidão)
-@st.cache_data(ttl=3600)
-def is_valid_image(url):
-    if not url:
-        return False
-    try:
-        resp = requests.head(url, timeout=3)
-        return resp.status_code == 200 and "image" in resp.headers.get("content-type", "")
-    except Exception:
-        return False
-
-# Renderiza a imagem abrindo no tamanho original ao clicar, ou exibe fallback se falhar
-def render_image(url):
-    if is_valid_image(url):
-        st.markdown(f"""
-            <a href="{url}" target="_blank" class="card-img-link" title="Clique para abrir a imagem no tamanho original">
-                <img src="{url}" style="width: 100%; height: 180px; object-fit: cover; object-position: top; border-radius: 8px; border: 1px solid {card_border}; display: block;" />
-            </a>
-        """, unsafe_allow_html=True)
-        return
-    
-    st.markdown("""
-        <div class='img-fallback'>
-            <span style='font-size: 1.5rem; margin-bottom: 4px;'>📷</span>
-            <span>Prévia em breve</span>
-        </div>
-    """, unsafe_allow_html=True)
-
-# =========================================================
-# ESTRUTURA DE DADOS DOS PROJETOS (Arquitetura Data-Driven)
-# Facilita a manutenção, adição e remoção de projetos.
-# =========================================================
-PROJETOS_PRODUCAO = [
-    {
-        "title": "🏥 GAPP CME",
-        "status": "🟢 EM PRODUÇÃO", "s_class": "badge-prod",
-        "access": "🔒 RESTRITO", "a_class": "badge-lock",
-        "desc": "Aplicação central desenvolvida para apoiar a organização, controle e os fluxos de trabalho dentro da Central de Material e Esterilização.",
-        "url": "https://gappcccme.streamlit.app/",
-        "img_pc": IMAGES["gapp"], "img_mob": IMAGES["gapp_mobile"]
-    },
-    {
-        "title": "📋 CME Pedidos",
-        "status": "🟢 EM PRODUÇÃO", "s_class": "badge-prod",
-        "access": "🔒 RESTRITO", "a_class": "badge-lock",
-        "desc": "Sistema voltado para agilizar o controle, registro e o gerenciamento de pedidos de materiais e insumos.",
-        "url": "https://cmepedidos.streamlit.app/",
-        "img_pc": IMAGES["cmepedidos"], "img_mob": IMAGES["cmepedidos_mobile"]
-    },
-    {
-        "title": "🏢 Solicitação de Unidades",
-        "status": "🟢 EM PRODUÇÃO", "s_class": "badge-prod",
-        "access": "🔒 RESTRITO", "a_class": "badge-lock",
-        "desc": "Interface intuitiva projetada para facilitar as solicitações de materiais vindas das diversas unidades do hospital para a CME.",
-        "url": "https://solicitacaounidades.streamlit.app/",
-        "img_pc": IMAGES["solicitacao"], "img_mob": IMAGES["solicitacao_mobile"]
-    },
-    {
-        "title": "🏷️ Gerador ZPL",
-        "status": "🟢 EM PRODUÇÃO", "s_class": "badge-prod",
-        "access": "🌐 ACESSO LIVRE", "a_class": "badge-public",
-        "desc": "Ferramenta útil para geração e formatação de códigos ZPL (Zebra), facilitando a impressão de etiquetas de identificação.",
-        "url": "https://geradorzpl.streamlit.app/",
-        "img_pc": IMAGES["zpl"], "img_mob": IMAGES["zpl_mobile"]
-    }
-]
-
-PROJETOS_DESENVOLVIMENTO = [
-    {
-        "title": "🔍 Track CME",
-        "status": "🚧 DESENVOLVIMENTO", "s_class": "badge-dev",
-        "access": "🔒 RESTRITO", "a_class": "badge-lock",
-        "desc": "Sistema focado no rastreamento e acompanhamento detalhado de itens e processos dentro da CME, aumentando o controle operacional.",
-        "url": "https://trackcme.streamlit.app/",
-        "img_pc": IMAGES["track"], "img_mob": IMAGES["track_mobile"]
-    },
-    {
-        "title": "📄 DocFlow",
-        "status": "🚧 DESENVOLVIMENTO", "s_class": "badge-dev",
-        "access": "🌐 ACESSO LIVRE", "a_class": "badge-public",
-        "desc": "Ferramenta projetada para automatizar a geração, organização e o fluxo de documentos e relatórios institucionais.",
-        "url": "https://docflowgenerator.streamlit.app/",
-        "img_pc": IMAGES["docflow"], "img_mob": IMAGES["docflow_mobile"]
-    }
-]
-
-# =========================================================
-# MONTAGEN DA INTERFACE (Renderização dos Componentes Visuais)
-# =========================================================
-
-# Cabeçalho Principal do Portfólio
-st.markdown("<h1 style='text-align: center;'>Olá! Bem-vindo ao meu portfólio</h1>", unsafe_allow_html=True)
-st.markdown(f"<p style='text-align: center; color: {sub_color}; font-size: 0.95rem; line-height: 1.6;'>Formado em Análise e Desenvolvimento de Sistemas. Uso Python e Streamlit para criar automações e sistemas práticos voltados para a rotina da CME (Central de Material e Esterilização) e do hospital.</p>", unsafe_allow_html=True)
-
-st.divider()
-
-# Seção explicativa sobre a iniciativa
-st.subheader("👋 Sobre este espaço")
-st.write("Embora não atue formalmente na equipe de TI, sempre gostei de colocar a mão na massa para resolver problemas reais da rotina de trabalho. Estes são alguns dos sistemas que desenvolvi por conta própria para otimizar processos internos.")
-
-# Caixa informativa de avisos importantes
-st.markdown("""
-<div class='info-box'>
-    🔒 <strong>Aviso de Acesso:</strong> Aplicações internas exigem login. <strong>Gerador ZPL</strong> e <strong>DocFlow</strong> estão abertos para testes.
-</div>
-""", unsafe_allow_html=True)
-
-# Função helper responsável por desenhar a grade de projetos dinamicamente em 2 colunas
-def render_project_grid(projects_list):
-    for i in range(0, len(projects_list), 2):
-        col1, col2 = st.columns(2)
-        
-        # Renderização do primeiro card da linha
-        with col1:
-            p = projects_list[i]
-            with st.container(border=True):
-                st.markdown(f"""
-                <div class='badge-container'>
-                    <span class='{p["s_class"]}'>{p["status"]}</span>
-                    <span class='{p["a_class"]}'>{p["access"]}</span>
-                </div>
-                """, unsafe_allow_html=True)
-                st.markdown(f"### {p['title']}")
-                
-                # Abas para alternar entre visualização PC e Mobile
-                t1, t2 = st.tabs(["🖥️ PC", "📱 Mobile"])
-                with t1: render_image(p["img_pc"])
-                with t2: render_image(p["img_mob"])
-
-                st.markdown(f"<div class='card-desc'>{p['desc']}</div>", unsafe_allow_html=True)
-                st.markdown(f"<p style='color: {sub_color}; font-size: 0.8rem; margin: 4px 0 8px 0;'>🛠️ Python | Streamlit</p>", unsafe_allow_html=True)
-                st.link_button("🔗 Abrir Aplicação" if "producao" in p["status"].lower() or "abr" in p["url"] else "🔗 Testar Ferramenta", p["url"])
-
-        # Renderização do segundo card da linha (se existir na lista)
-        if i + 1 < len(projects_list):
-            with col2:
-                p = projects_list[i + 1]
-                with st.container(border=True):
-                    st.markdown(f"""
-                    <div class='badge-container'>
-                        <span class='{p["s_class"]}'>{p["status"]}</span>
-                        <span class='{p["a_class"]}'>{p["access"]}</span>
-                    </div>
-                    """, unsafe_allow_html=True)
-                    st.markdown(f"### {p['title']}")
-                    
-                    t1, t2 = st.tabs(["🖥️ PC", "📱 Mobile"])
-                    with t1: render_image(p["img_pc"])
-                    with t2: render_image(p["img_mob"])
-
-                    st.markdown(f"<div class='card-desc'>{p['desc']}</div>", unsafe_allow_html=True)
-                    st.markdown(f"<p style='color: {sub_color}; font-size: 0.8rem; margin: 4px 0 8px 0;'>🛠️ Python | Streamlit</p>", unsafe_allow_html=True)
-                    st.link_button("🔗 Abrir Aplicação" if "producao" in p["status"].lower() else "🔗 Testar Ferramenta", p["url"])
-
-# SEÇÃO 1: Projetos Concluídos (Em Produção)
-st.subheader("🚀 Projetos Concluídos (Em Produção)")
-render_project_grid(PROJETOS_PRODUCAO)
-
-st.divider()
-
-# SEÇÃO 2: Projetos em Desenvolvimento
-st.subheader("🚧 Projetos em Desenvolvimento")
-render_project_grid(PROJETOS_DESENVOLVIMENTO)
-
-st.divider()
-
-# Seção de Formação Acadêmica e Filosofia de Trabalho
-st.subheader("📚 Minha Formação & Filosofia")
-st.markdown("""
-* **Graduação:** Análise e Desenvolvimento de Sistemas.
-* **Abordagem:** Foco total em utilidade prática e resolução de gargalos operacionais na área da saúde.
-""")
-
-st.markdown("---")
-
-# Rodapé com Chamada para Ação / Contato via WhatsApp
-st.markdown(f"""
-<div style='text-align: center; margin-top: 20px;'>
-    <p style='color: {sub_color}; font-size: 0.85rem; margin-bottom: 8px;'>Deseja uma demonstração dos sistemas restritos?</p>
-    <a href='https://wa.me/5511970967963' target='_blank' class='contact-link'>
-        💬 Solicitar Demonstração / Contato
-    </a>
-</div>
-""", unsafe_allow_html=True)
-          `
-        }
-      }, document.getElementById("root"));
-    </script>
+    <!-- Eruda (Console de debug mobile — descomente apenas durante testes) -->
+    <!--
+    <script src="https://cdn.jsdelivr.net/npm/eruda"></script>
+    <script>eruda.init();</script>
+    -->
   </body>
 </html>
