@@ -858,3 +858,121 @@ body {
     display: none;
   }
 }
+
+/* =========================================================
+   10. REFINAMENTO UX/UI v2.1
+   ========================================================= */
+
+/* Centraliza grade apenas quando houver exatamente 1 card na seção */
+.projects-grid.is-single {
+  grid-template-columns: minmax(0, 520px);
+  justify-content: center;
+}
+
+/* Micro-interação e respiro dos cards no desktop */
+.project-card {
+  gap: 12px;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+@media (hover: hover) {
+  .project-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(2, 6, 23, 0.24);
+  }
+}
+
+/* Controle segmentado discreto para as abas PC / Mobile (não compete com o CTA) */
+.preview-tabs {
+  display: inline-flex;
+  width: fit-content;
+  padding: 3px;
+  gap: 3px;
+  border-radius: 8px;
+  background-color: var(--surface-subtle);
+  border: 1px solid var(--border);
+}
+
+.tab-btn {
+  border: 1px solid transparent;
+  background-color: transparent;
+  padding: 4px 10px;
+  border-radius: 6px;
+  color: var(--text-muted);
+}
+
+.tab-btn:hover {
+  color: var(--text);
+}
+
+.tab-btn[aria-selected="true"] {
+  background-color: var(--surface);
+  border-color: rgba(56, 189, 248, 0.45);
+  color: var(--text);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
+}
+
+/* Botão secundário interativo para projetos sob consulta */
+.card-cta.cta-request {
+  background-color: var(--surface-subtle);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+}
+
+.card-cta.cta-request:hover {
+  background-color: var(--accent-soft);
+  border-color: #38bdf8;
+  color: var(--text);
+}
+
+/* Ações do rodapé (E-mail + Copiar e-mail lado a lado no desktop) */
+.footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.copy-email-btn {
+  padding: 10px 16px;
+  border-radius: 999px;
+  background-color: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.copy-email-btn:hover {
+  border-color: #38bdf8;
+  color: var(--text);
+  background-color: var(--accent-soft);
+}
+
+/* Toast de confirmação ao copiar e-mail */
+.ux-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%) translateY(16px);
+  background-color: #0f172a;
+  color: #f8fafc;
+  border: 1px solid #38bdf8;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+  z-index: 10000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.ux-toast.visible {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
