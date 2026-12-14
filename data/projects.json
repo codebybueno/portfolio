@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:06:31.074435Z",
+  "generated_at": "2026-12-14T23:16:07.494126Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -326,6 +326,31 @@
         {
           "message": "feat(whatsapp): otimiza formatação de mensagens e links de fotos",
           "date": "2026-09-24T23:26:00Z"
+        }
+      ]
+    },
+    {
+      "slug": "bee-manager-pro",
+      "title": "🐝 Bee Manager Pro",
+      "category": "desenvolvimento",
+      "status": "desenvolvimento",
+      "access": "livre",
+      "order": 12,
+      "description": "Aplicação voltada à meliponicultura (abelhas sem ferrão), auxiliando no acompanhamento de enxames, divisões, manejos e colheitas.",
+      "url": "",
+      "stack": [
+        "Gerenciamento",
+        "Javascript",
+        "Python",
+        "Streamlit"
+      ],
+      "img_pc": "",
+      "img_mobile": "",
+      "updated_at": "2026-12-14T23:13:31Z",
+      "updates": [
+        {
+          "message": "Criado README.md",
+          "date": "2026-12-14T23:11:18Z"
         }
       ]
     },
