@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:25:00Z",
+  "generated_at": "2026-12-14T23:06:31.074435Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -8,16 +8,99 @@
       "status": "producao",
       "access": "restrito",
       "order": 1,
-      "description": "Aplicação central desenvolvida para apoiar a organização, controle e os fluxos de trabalho dentro da Central de Material e Esterilização.",
-      "url": "https://gappcccme.streamlit.app/",
+      "description": "Plataforma hospitalar para CME e Centro Cirúrgico (v4.3.7) com cruzamento de Mapas x GAPP (418 kits), bloqueio de erros clínicos, proteção LGPD 100% no navegador (SheetJS + pdf-lib), geração de PDFs/Mapas por Escala e Copiloto SIAF offline (v5.8.7).",
+      "url": "https://gappcccme.streamlit.app",
       "stack": [
+        "Healthcare",
+        "Healthtech",
+        "Javascript",
+        "Pytest",
         "Python",
         "Streamlit"
       ],
       "img_pc": "",
       "img_mobile": "",
-      "updated_at": null,
-      "updates": []
+      "updated_at": "2026-12-12T09:14:32Z",
+      "updates": [
+        {
+          "message": "feat(ml,copiloto): sugere NE1012 (Coordotomia) e NE2017 (Denervacao) para manipulacao articular isolada preservando travas clinicas",
+          "date": "2026-12-12T09:14:30Z"
+        },
+        {
+          "message": "release: GAPP-CC-CME v4.3.7 + Copiloto SIAF v5.8.7 (Scroll livre na aba CME no Modo Dock e fallback automatico de sugestao ML >=70% na Programacao Padrao A4 com selo SUGESTAO XX%)",
+          "date": "2026-12-12T08:10:15Z"
+        },
+        {
+          "message": "release: GAPP-CC-CME v4.3.6 + Copiloto SIAF v5.8.6 (Vocabulario Unico Python->JSON->JS, trava MAT:ADULTO, Alertas Clinicos Via/Otica + Auditoria de Codigos, Ureteroscopio por sexo no A4, Gerador de Secrets com usuarios ativos, De/Para SIAF->GAPP e Backup da Memoria)",
+          "date": "2026-12-12T06:25:51Z"
+        }
+      ]
+    },
+    {
+      "slug": "mapa-gestor",
+      "title": "📊 Mapa Gestor",
+      "category": "producao",
+      "status": "producao",
+      "access": "livre",
+      "order": 2,
+      "description": "Sistema para o Centro de Material e Esterilização (CME) focado em gerenciar avisos cirúrgicos e calcular automaticamente a demanda quantitativa de materiais e insumos necessários.",
+      "url": "https://mapagestor.streamlit.app",
+      "stack": [
+        "Healthcare",
+        "Healthtech",
+        "Python",
+        "Streamlit"
+      ],
+      "img_pc": "",
+      "img_mobile": "",
+      "updated_at": "2026-12-12T22:24:57Z",
+      "updates": [
+        {
+          "message": "feat: reformula Mapa Gestor v2.3 no estilo GAPP-CC-CME com separacao CME/OPME e PDFs por setor",
+          "date": "2026-12-12T22:24:55Z"
+        },
+        {
+          "message": "fix(parser/ui): corrige limpeza de sufixos, suporte a Dark/Light e unificação de dados",
+          "date": "2026-09-18T21:04:16Z"
+        },
+        {
+          "message": "fix: corrige duplicidades, limpeza de ruído no parser e layout do PDF/Dashboard",
+          "date": "2026-09-18T20:37:52Z"
+        }
+      ]
+    },
+    {
+      "slug": "mapa-opme",
+      "title": "🗺️ Mapa OPME",
+      "category": "producao",
+      "status": "producao",
+      "access": "livre",
+      "order": 3,
+      "description": "Solução digital para controle diário de materiais em CME/OPME. Facilita o acompanhamento do fluxo de esterilização e gera relatórios impressos com cabeçalho para validação do enfermeiro.",
+      "url": "https://mapaopme.streamlit.app",
+      "stack": [
+        "Healthcare",
+        "Healthtech",
+        "Python",
+        "Streamlit"
+      ],
+      "img_pc": "",
+      "img_mobile": "",
+      "updated_at": "2026-09-21T19:05:52Z",
+      "updates": [
+        {
+          "message": "Adicionado CSV de Teste ao projeto",
+          "date": "2026-09-21T19:05:45Z"
+        },
+        {
+          "message": "feat(cme): destaca empresas declinadas em vermelho no PDF",
+          "date": "2026-09-21T03:38:59Z"
+        },
+        {
+          "message": "fix(cme): separa horario e paciente em linhas distintas no WhatsApp",
+          "date": "2026-09-21T03:09:31Z"
+        }
+      ]
     },
     {
       "slug": "gerador-zpl",
@@ -25,18 +108,162 @@
       "category": "producao",
       "status": "producao",
       "access": "livre",
-      "order": 2,
-      "description": "Ferramenta útil para geração e formatação de códigos ZPL (Zebra), facilitando a impressão de etiquetas de identificação.",
-      "url": "https://geradorzpl.streamlit.app/",
+      "order": 6,
+      "description": "​Gerador sob demanda de etiquetas cirúrgicas em PDF e ZPL (Zebra) com suporte a White Label, QR Code opcional e sequenciamento dinâmico desenvolvido em Python e Streamlit.",
+      "url": "https://geradorzpl.streamlit.app",
       "stack": [
+        "Healthcare",
+        "Healthtech",
         "Python",
-        "Streamlit",
-        "ZPL"
+        "Strreamlit",
+        "Zpl"
       ],
       "img_pc": "",
       "img_mobile": "",
-      "updated_at": null,
-      "updates": []
+      "updated_at": "2026-12-13T00:19:14Z",
+      "updates": [
+        {
+          "message": "fix(ui): tela cheia 100vw x 100dvh sem trava de 640px, scroll interno sob demanda e contraste de botoes",
+          "date": "2026-12-13T00:19:11Z"
+        },
+        {
+          "message": "fix(ui): scroll interno nativo com height/key, corrige sobreposicoes e tema escuro completo",
+          "date": "2026-12-13T00:12:55Z"
+        },
+        {
+          "message": "feat(ui): redesign estilo GAPP-CC-CME com menu superior, zero scroll, IB individual e toggles sincronizados",
+          "date": "2026-12-13T00:01:10Z"
+        }
+      ]
+    },
+    {
+      "slug": "gerador-qr",
+      "title": "🔳 Gerador QR",
+      "category": "producao",
+      "status": "producao",
+      "access": "livre",
+      "order": 7,
+      "description": "Aplicativo web profissional em Python e Streamlit para criação de QR Codes altamente personalizados. Suporta múltiplos tipos de conteúdo (URLs, WhatsApp, Wi-Fi, etc.), inserção de logotipo com remoção automática de fundo por IA (rembg) e exportação em PNG, JPG, PDF e SVG vetorizado.",
+      "url": "https://geradorqr.streamlit.app",
+      "stack": [
+        "Python",
+        "Qrcode Generator",
+        "Streamlit"
+      ],
+      "img_pc": "",
+      "img_mobile": "",
+      "updated_at": "2026-09-12T16:25:31Z",
+      "updates": [
+        {
+          "message": "fix: substitui use_container_width por use_column_width para garantir compatibilidade de exibição de imagem no streamlit",
+          "date": "2026-09-12T16:25:27Z"
+        },
+        {
+          "message": "fix: implementa st.session_state para cachear a imagem gerada e evitar congelamento ou reexecução indesejada ao clicar em baixar no mobile",
+          "date": "2026-09-12T15:51:14Z"
+        },
+        {
+          "message": "refactor: modulariza o código em funções independentes, força título em uma linha no mobile com white-space e centraliza perfeitamente o texto do rótulo da moldura",
+          "date": "2026-09-12T15:33:06Z"
+        }
+      ]
+    },
+    {
+      "slug": "apis-life",
+      "title": "🐝 Apis Life",
+      "category": "producao",
+      "status": "producao",
+      "access": "livre",
+      "order": 10,
+      "description": "Web app em Streamlit para e-commerce, catálogo de produtos e serviços apícolas da Apis Life, com carrinho integrado ao WhatsApp e sincronização de dados via Google Sheets.",
+      "url": "https://apislife.streamlit.app",
+      "stack": [
+        "Ecommerce",
+        "Python",
+        "Streamlit"
+      ],
+      "img_pc": "",
+      "img_mobile": "",
+      "updated_at": "2026-09-22T09:06:12Z",
+      "updates": [
+        {
+          "message": "feat: adiciona canais de contato múltiplos (WhatsApp e E-mail) e otimizações de UX/UI",
+          "date": "2026-09-22T09:06:10Z"
+        },
+        {
+          "message": "feat: melhorias de UX/UI, ajuste de logo no desktop e fallback para WhatsApp ausente",
+          "date": "2026-09-22T08:38:52Z"
+        },
+        {
+          "message": "fix(ui): corrigir parâmetro inválido no st.container",
+          "date": "2026-09-13T16:55:07Z"
+        }
+      ]
+    },
+    {
+      "slug": "cme-online",
+      "title": "📋 CME Online",
+      "category": "desenvolvimento",
+      "status": "desenvolvimento",
+      "access": "restrito",
+      "order": 4,
+      "description": "Sistema web em Streamlit e Python para gestão da CME (Central de Material e Esterilização). Permite solicitações de unidades hospitalares, controle de estoque alfabético, geração de PDFs em memória, controle logístico, backup em CSV e exclusão segura de histórico.",
+      "url": "https://cmeonline.streamlit.app",
+      "stack": [
+        "Healthcare",
+        "Healthtech",
+        "Python",
+        "Streamlit"
+      ],
+      "img_pc": "",
+      "img_mobile": "",
+      "updated_at": "2026-09-25T23:51:59Z",
+      "updates": [
+        {
+          "message": "Update requirements to include reportlab and psycopg[binary]",
+          "date": "2026-09-25T23:51:59Z"
+        },
+        {
+          "message": "style: adapta cores de destaque de alerta e prioridade para modo claro e escuro usando variáveis CSS",
+          "date": "2026-09-14T12:41:16Z"
+        },
+        {
+          "message": "feat: ajusta cores de tabelas para tema escuro e destaca itens urgentes na aba de prioridades",
+          "date": "2026-09-14T01:45:21Z"
+        }
+      ]
+    },
+    {
+      "slug": "cme-web",
+      "title": "🌐 CME Web",
+      "category": "desenvolvimento",
+      "status": "desenvolvimento",
+      "access": "restrito",
+      "order": 5,
+      "description": "Plataforma web modular em React + Vite para gestão completa de CME (Central de Material e Esterilização): Gerador de Programação Cirúrgica (GAPP), Expurgo, Preparo, Autoclave e Arsenal Estéril, com tema Light/Dark e arquitetura pronta para LGPD client-side.",
+      "url": "https://cmeweb.vercel.app",
+      "stack": [
+        "Api Rest",
+        "Healthcare",
+        "Healthtech",
+        "Helthcare",
+        "Javascript",
+        "Sheetsjs",
+        "Typescript"
+      ],
+      "img_pc": "",
+      "img_mobile": "",
+      "updated_at": "2026-12-07T15:47:51Z",
+      "updates": [
+        {
+          "message": "feat(ui): substitui emoji de hospital pelo icone na tela de Login e Topbar",
+          "date": "2026-12-07T15:47:48Z"
+        },
+        {
+          "message": "Primeiro commit",
+          "date": "2026-12-07T13:26:42Z"
+        }
+      ]
     },
     {
       "slug": "doc-flow-generator",
@@ -44,17 +271,31 @@
       "category": "desenvolvimento",
       "status": "desenvolvimento",
       "access": "livre",
-      "order": 1,
-      "description": "Ferramenta projetada para automatizar a geração, organização e o fluxo de documentos e relatórios.",
-      "url": "https://docflowgenerator.streamlit.app/",
+      "order": 8,
+      "description": "Plataforma web modular em Streamlit para criação, edição assistida, preenchimento dinâmico de variáveis, geração por IA e exportação profissional de minutas corporativas em PDF, Word e Markdown.",
+      "url": "https://docflowgenerator.streamlit.app",
       "stack": [
+        "Pdf Generation",
         "Python",
         "Streamlit"
       ],
       "img_pc": "",
       "img_mobile": "",
-      "updated_at": null,
-      "updates": []
+      "updated_at": "2026-09-11T10:50:12Z",
+      "updates": [
+        {
+          "message": "Renomeia arquivos para app.py",
+          "date": "2026-09-11T10:50:10Z"
+        },
+        {
+          "message": "Added Dev Container Folder",
+          "date": "2026-09-04T12:29:02Z"
+        },
+        {
+          "message": "Correção de erro",
+          "date": "2026-09-02T10:59:51Z"
+        }
+      ]
     },
     {
       "slug": "gloster-manager-pro",
@@ -62,71 +303,135 @@
       "category": "desenvolvimento",
       "status": "desenvolvimento",
       "access": "restrito",
-      "order": 2,
-      "description": "Sistema de gestão em desenvolvimento para criadores de canários Gloster, focado em controle de plantel, ninhadas e genealogia.",
-      "url": "",
+      "order": 11,
+      "description": "​🐤 Sistema em Python (Streamlit) para gestão de plantel e avaliação técnica de Canários Gloster no padrão oficial OMJ/FOB, com suporte a banco de dados SQLite local e Supabase em nuvem.",
+      "url": "https://glostermanagerpro.streamlit.app",
       "stack": [
+        "Gerenciamento",
         "Python",
         "Streamlit"
       ],
       "img_pc": "",
       "img_mobile": "",
-      "updated_at": null,
-      "updates": []
+      "updated_at": "2026-09-24T23:42:22Z",
+      "updates": [
+        {
+          "message": "Atualizado mensagem do whats",
+          "date": "2026-09-24T23:42:16Z"
+        },
+        {
+          "message": "feat: atualizar link clicável do WhatsApp e refinamentos no pedigree",
+          "date": "2026-09-24T23:32:47Z"
+        },
+        {
+          "message": "feat(whatsapp): otimiza formatação de mensagens e links de fotos",
+          "date": "2026-09-24T23:26:00Z"
+        }
+      ]
     },
     {
-      "slug": "bee-manager-pro",
-      "title": "🐝 Bee Manager Pro",
-      "category": "desenvolvimento",
-      "status": "desenvolvimento",
-      "access": "restrito",
-      "order": 3,
-      "description": "Aplicação voltada à meliponicultura (abelhas sem ferrão), auxiliando no acompanhamento de enxames, divisões e manejos.",
-      "url": "",
-      "stack": [
-        "Python",
-        "Streamlit"
-      ],
-      "img_pc": "",
-      "img_mobile": "",
-      "updated_at": null,
-      "updates": []
-    },
-    {
-      "slug": "the-legend-of-madson",
-      "title": "👻 The Legend of Madson",
+      "slug": "receitas-da-familia",
+      "title": "🍲 Receitas da Família",
       "category": "pessoal",
-      "status": "desenvolvimento",
+      "status": "producao",
       "access": "livre",
-      "order": 1,
-      "description": "Jogo autoral de terror ambientado em um hospital, explorando atmosfera sombria, narrativa e mecânicas interativas.",
-      "url": "",
+      "order": 9,
+      "description": "​👩‍🍳 Um aplicativo web feito com muito carinho em Python e Streamlit para ser o livro de receitas digital da nossa família, integrado ao Google Sheets.",
+      "url": "https://receitasdafamilia.streamlit.app",
       "stack": [
-        "Game Dev",
-        "Web"
+        "Google Forms",
+        "Google Sheets",
+        "Python",
+        "Recipies",
+        "Streamlit"
       ],
       "img_pc": "",
       "img_mobile": "",
-      "updated_at": null,
-      "updates": []
+      "updated_at": "2026-09-22T22:00:34Z",
+      "updates": [
+        {
+          "message": "Atualizado README.md",
+          "date": "2026-09-22T22:00:27Z"
+        },
+        {
+          "message": "fix: titulo da receita no modo cozinha com cor laranja padronizada",
+          "date": "2026-09-22T21:28:13Z"
+        },
+        {
+          "message": "fix: aplica estilo de caixa com borda lateral no titulo do modo cozinha e corrige tamanho do titulo na lista de compras",
+          "date": "2026-09-22T21:23:46Z"
+        }
+      ]
     },
     {
       "slug": "secret-room",
       "title": "🛋️ Secret Room",
       "category": "pessoal",
-      "status": "desenvolvimento",
+      "status": "producao",
       "access": "restrito",
-      "order": 2,
+      "order": 13,
       "description": "Simulador interativo de um quarto de apartamento com objetos clicáveis, memórias personalizadas e um chat particular oculto.",
       "url": "",
       "stack": [
-        "Interativo",
-        "Web"
+        "Css3",
+        "Html5",
+        "Javascript",
+        "Supabase"
       ],
       "img_pc": "",
       "img_mobile": "",
-      "updated_at": null,
-      "updates": []
+      "updated_at": "2026-12-13T00:22:29Z",
+      "updates": [
+        {
+          "message": "Adcionado mensagem",
+          "date": "2026-12-13T00:22:23Z"
+        },
+        {
+          "message": "Realizado correção de bugs",
+          "date": "2026-12-11T21:53:10Z"
+        },
+        {
+          "message": "Realizado alterações de segurança",
+          "date": "2026-12-11T18:57:02Z"
+        }
+      ]
+    },
+    {
+      "slug": "the-legend-of-madson",
+      "title": "👻 The Legend of Madson",
+      "category": "pessoal",
+      "status": "producao",
+      "access": "livre",
+      "order": 14,
+      "description": "Jogo de ação e plataforma 2D em Phaser 3 e Vite, ambientado em um hospital noturno com elementos sobrenaturais, humor brasileiro e mecânicas de logística e combate. Compatível com PC, navegadores e Android (Termux/Acode).",
+      "url": "https://thelegendofmadson.vercel.app",
+      "stack": [
+        "Css",
+        "Gamedev",
+        "Html",
+        "Javascript",
+        "Phaser3",
+        "Pwa App",
+        "Python",
+        "Vite"
+      ],
+      "img_pc": "",
+      "img_mobile": "",
+      "updated_at": "2026-12-11T23:28:44Z",
+      "updates": [
+        {
+          "message": "perf(gameplay): calibra agilidade, pulo e responsividade mobile para escala 0.54",
+          "date": "2026-12-11T23:28:42Z"
+        },
+        {
+          "message": "fix(art): ajusta escala unificada (0.54) e paridade de altura no agachamento",
+          "date": "2026-12-11T23:08:51Z"
+        },
+        {
+          "message": "feat(art): reformulação visual 32-bit HD (Madson, Forma Maldição, Guitarra e Códex) e ajustes de gameplay",
+          "date": "2026-12-11T20:54:09Z"
+        }
+      ]
     }
   ]
 }
