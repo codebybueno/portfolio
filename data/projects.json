@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:16:07.494126Z",
+  "generated_at": "2026-12-14T23:20:08.606301Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -313,8 +313,12 @@
       ],
       "img_pc": "",
       "img_mobile": "",
-      "updated_at": "2026-09-24T23:42:22Z",
+      "updated_at": "2026-12-14T23:18:56Z",
       "updates": [
+        {
+          "message": "Alterado README.md",
+          "date": "2026-12-14T23:18:50Z"
+        },
         {
           "message": "Atualizado mensagem do whats",
           "date": "2026-09-24T23:42:16Z"
@@ -322,10 +326,6 @@
         {
           "message": "feat: atualizar link clicável do WhatsApp e refinamentos no pedigree",
           "date": "2026-09-24T23:32:47Z"
-        },
-        {
-          "message": "feat(whatsapp): otimiza formatação de mensagens e links de fotos",
-          "date": "2026-09-24T23:26:00Z"
         }
       ]
     },
