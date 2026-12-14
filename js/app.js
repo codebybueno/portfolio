@@ -1,90 +1,128 @@
 /* =========================================================
+   ESTAÇÕES DA RÁDIO AMBIENTE (Streams HTTPS estáveis, sem anúncios)
+   Você pode adicionar ou substituir por qualquer stream HTTPS (.mp3 / .aac)
+   ========================================================= */
+const RADIO_STATIONS = [
+  { name: "Lo-Fi Groove", url: "https://ice1.somafm.com/groovesalad-128-mp3" },
+  { name: "Ambient Space", url: "https://ice1.somafm.com/spacestation-128-mp3" },
+  { name: "Chill Lush", url: "https://ice1.somafm.com/lush-128-mp3" }
+];
+
+/* =========================================================
    FALLBACK LOCAL (usado apenas se data/projects.json falhar)
    ========================================================= */
 const FALLBACK_DATA = {
   generated_at: null,
   projects: [
     {
-      slug: "gapp",
+      slug: "gapp-cc-cme",
       title: "🏥 GAPP CME",
+      category: "producao",
       status: "producao",
       access: "restrito",
+      order: 1,
       description:
         "Aplicação central desenvolvida para apoiar a organização, controle e os fluxos de trabalho dentro da Central de Material e Esterilização.",
       url: "https://gappcccme.streamlit.app/",
       stack: ["Python", "Streamlit"],
-      img_pc: "./assets/gapp.jpg",
-      img_mobile: "./assets/gapp_mobile.jpg",
+      img_pc: "./assets/gapp-cc-cme/preview-pc.jpg",
+      img_mobile: "./assets/gapp-cc-cme/preview-mobile.jpg",
       updated_at: null,
       updates: []
     },
     {
-      slug: "cmepedidos",
-      title: "📋 CME Pedidos",
-      status: "producao",
-      access: "restrito",
-      description:
-        "Sistema voltado para agilizar o controle, registro e o gerenciamento de pedidos de materiais e insumos.",
-      url: "https://cmepedidos.streamlit.app/",
-      stack: ["Python", "Streamlit"],
-      img_pc: "./assets/cmepedidos.jpg",
-      img_mobile: "./assets/cmepedidos_mobile.jpg",
-      updated_at: null,
-      updates: []
-    },
-    {
-      slug: "solicitacao",
-      title: "🏢 Solicitação de Unidades",
-      status: "producao",
-      access: "restrito",
-      description:
-        "Interface intuitiva projetada para facilitar as solicitações de materiais vindas das diversas unidades do hospital para a CME.",
-      url: "https://solicitacaounidades.streamlit.app/",
-      stack: ["Python", "Streamlit"],
-      img_pc: "./assets/solicitacao.jpg",
-      img_mobile: "./assets/solicitacao_mobile.jpg",
-      updated_at: null,
-      updates: []
-    },
-    {
-      slug: "zpl",
+      slug: "gerador-zpl",
       title: "🏷️ Gerador ZPL",
+      category: "producao",
       status: "producao",
       access: "livre",
+      order: 2,
       description:
         "Ferramenta útil para geração e formatação de códigos ZPL (Zebra), facilitando a impressão de etiquetas de identificação.",
       url: "https://geradorzpl.streamlit.app/",
       stack: ["Python", "Streamlit"],
-      img_pc: "./assets/zpl.jpg",
-      img_mobile: "./assets/zpl_mobile.jpg",
+      img_pc: "./assets/gerador-zpl/preview-pc.jpg",
+      img_mobile: "./assets/gerador-zpl/preview-mobile.jpg",
       updated_at: null,
       updates: []
     },
     {
-      slug: "track",
-      title: "🔍 Track CME",
-      status: "desenvolvimento",
-      access: "restrito",
-      description:
-        "Sistema focado no rastreamento e acompanhamento detalhado de itens e processos dentro da CME, aumentando o controle operacional.",
-      url: "https://trackcme.streamlit.app/",
-      stack: ["Python", "Streamlit"],
-      img_pc: "./assets/track.jpg",
-      img_mobile: "./assets/track_mobile.jpg",
-      updated_at: null,
-      updates: []
-    },
-    {
-      slug: "docflow",
+      slug: "doc-flow-generator",
       title: "📄 DocFlow",
+      category: "desenvolvimento",
       status: "desenvolvimento",
       access: "livre",
+      order: 1,
       description:
-        "Ferramenta projetada para automatizar a geração, organização e o fluxo de documentos e relatórios institucionais.",
+        "Ferramenta projetada para automatizar a geração, organização e o fluxo de documentos e relatórios.",
       url: "https://docflowgenerator.streamlit.app/",
       stack: ["Python", "Streamlit"],
-      img_pc: "./assets/docflow.jpg",
-      img_mobile: "./assets/docflow_mobile.jpg",
+      img_pc: "./assets/doc-flow-generator/preview-pc.jpg",
+      img_mobile: "./assets/doc-flow-generator/preview-mobile.jpg",
+      updated_at: null,
+      updates: []
+    },
+    {
+      slug: "gloster-manager-pro",
+      title: "🐦 Gloster Manager Pro",
+      category: "desenvolvimento",
+      status: "desenvolvimento",
+      access: "restrito",
+      order: 2,
+      description:
+        "Sistema de gestão em desenvolvimento para criadores de canários Gloster, focado em controle de plantel, ninhadas e genealogia.",
+      url: "",
+      stack: ["Python", "Streamlit"],
+      img_pc: "./assets/gloster-manager-pro/preview-pc.jpg",
+      img_mobile: "./assets/gloster-manager-pro/preview-mobile.jpg",
+      updated_at: null,
+      updates: []
+    },
+    {
+      slug: "bee-manager-pro",
+      title: "🐝 Bee Manager Pro",
+      category: "desenvolvimento",
+      status: "desenvolvimento",
+      access: "restrito",
+      order: 3,
+      description:
+        "Aplicação voltada à meliponicultura (abelhas sem ferrão), auxiliando no acompanhamento de enxames, divisões e manejos.",
+      url: "",
+      stack: ["Python", "Streamlit"],
+      img_pc: "./assets/bee-manager-pro/preview-pc.jpg",
+      img_mobile: "./assets/bee-manager-pro/preview-mobile.jpg",
+      updated_at: null,
+      updates: []
+    },
+    {
+      slug: "the-legend-of-madson",
+      title: "👻 The Legend of Madson",
+      category: "pessoal",
+      status: "desenvolvimento",
+      access: "livre",
+      order: 1,
+      description:
+        "Jogo autoral de terror ambientado em um hospital, explorando atmosfera sombria, narrativa e mecânicas interativas.",
+      url: "",
+      stack: ["Game Dev", "Web"],
+      img_pc: "./assets/the-legend-of-madson/preview-pc.jpg",
+      img_mobile: "./assets/the-legend-of-madson/preview-mobile.jpg",
+      updated_at: null,
+      updates: []
+    },
+    {
+      slug: "secret-room",
+      title: "🛋️ Secret Room",
+      category: "pessoal",
+      status: "desenvolvimento",
+      access: "restrito",
+      order: 2,
+      description:
+        "Simulador interativo de um quarto de apartamento com objetos clicáveis, memórias personalizadas e um chat particular oculto.",
+      url: "",
+      stack: ["Interativo", "Web"],
+      img_pc: "./assets/secret-room/preview-pc.jpg",
+      img_mobile: "./assets/secret-room/preview-mobile.jpg",
       updated_at: null,
       updates: []
     }
@@ -144,6 +182,96 @@ function formatShortDate(isoString) {
   const date = new Date(isoString);
   if (Number.isNaN(date.getTime())) return "";
   return date.toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit" });
+}
+
+/* =========================================================
+   RÁDIO DISCRETA NO TOPO (Sempre pausada por padrão)
+   ========================================================= */
+function initRadio() {
+  const toggleBtn = document.getElementById("radio-toggle");
+  const nextBtn = document.getElementById("radio-next");
+  const iconEl = document.getElementById("radio-icon");
+  const labelEl = document.getElementById("radio-label");
+
+  if (!toggleBtn || RADIO_STATIONS.length === 0) return;
+
+  const audio = new Audio();
+  audio.preload = "none";
+  audio.volume = 0.35;
+
+  let stationIdx = Number(localStorage.getItem("portfolio-radio-station") || 0) % RADIO_STATIONS.length;
+  let isPlaying = false;
+
+  function updateUI(stateText = null) {
+    toggleBtn.classList.toggle("is-playing", isPlaying);
+    toggleBtn.setAttribute("aria-pressed", String(isPlaying));
+    nextBtn.hidden = !isPlaying;
+
+    if (stateText) {
+      labelEl.textContent = stateText;
+      return;
+    }
+
+    if (isPlaying) {
+      iconEl.textContent = "⏸";
+      labelEl.textContent = RADIO_STATIONS[stationIdx].name;
+      toggleBtn.title = `Pausar rádio (${RADIO_STATIONS[stationIdx].name})`;
+    } else {
+      iconEl.textContent = "🎧";
+      labelEl.textContent = "Rádio";
+      toggleBtn.title = "Tocar rádio ambiente (lo-fi / instrumental)";
+    }
+  }
+
+  async function startStream() {
+    const station = RADIO_STATIONS[stationIdx];
+    audio.src = station.url;
+    labelEl.textContent = "Conectando...";
+
+    try {
+      await audio.play();
+      isPlaying = true;
+      localStorage.setItem("portfolio-radio-station", String(stationIdx));
+      updateUI();
+    } catch (err) {
+      isPlaying = false;
+      updateUI("Indisponível");
+      setTimeout(() => updateUI(), 2500);
+    }
+  }
+
+  function stopStream() {
+    audio.pause();
+    audio.removeAttribute("src");
+    audio.load();
+    isPlaying = false;
+    updateUI();
+  }
+
+  toggleBtn.addEventListener("click", () => {
+    if (isPlaying) {
+      stopStream();
+    } else {
+      startStream();
+    }
+  });
+
+  nextBtn.addEventListener("click", () => {
+    stationIdx = (stationIdx + 1) % RADIO_STATIONS.length;
+    if (isPlaying) {
+      startStream();
+    }
+  });
+
+  audio.addEventListener("error", () => {
+    if (isPlaying) {
+      isPlaying = false;
+      updateUI("Offline");
+      setTimeout(() => updateUI(), 2500);
+    }
+  });
+
+  updateUI();
 }
 
 /* =========================================================
@@ -227,18 +355,29 @@ function initLightbox() {
    RENDERIZAÇÃO DOS CARDS
    ========================================================= */
 function createProjectCard(project) {
+  const category = project.category || project.status || "producao";
   const isProd = project.status === "producao";
+  const isPersonal = category === "pessoal";
   const isFree = project.access === "livre";
 
-  const statusBadge = isProd
-    ? '<span class="badge badge-prod">🟢 EM PRODUÇÃO</span>'
-    : '<span class="badge badge-dev">🚧 DESENVOLVIMENTO</span>';
+  let statusBadge = '<span class="badge badge-prod">🟢 EM PRODUÇÃO</span>';
+  if (isPersonal && !isProd) {
+    statusBadge = '<span class="badge badge-lab">🎮 LAB / EM DEV</span>';
+  } else if (isPersonal && isProd) {
+    statusBadge = '<span class="badge badge-lab">✨ PROJETO PESSOAL</span>';
+  } else if (!isProd) {
+    statusBadge = '<span class="badge badge-dev">🚧 DESENVOLVIMENTO</span>';
+  }
 
   const accessBadge = isFree
     ? '<span class="badge badge-public">🌐 ACESSO LIVRE</span>'
     : '<span class="badge badge-lock">🔒 RESTRITO</span>';
 
-  const ctaLabel = isFree ? "🚀 Testar Ferramenta" : "🔗 Abrir Aplicação";
+  const ctaLabel = isFree
+    ? isPersonal
+      ? "🎮 Explorar Projeto"
+      : "🚀 Testar Ferramenta"
+    : "🔗 Abrir Aplicação";
   const ctaClass = isFree ? "card-cta cta-free" : "card-cta";
 
   const stackHtml = (project.stack || ["Python", "Streamlit"])
@@ -270,6 +409,10 @@ function createProjectCard(project) {
     `
       : "";
 
+  const ctaHtml = project.url
+    ? `<a href="${escapeHtml(project.url)}" target="_blank" rel="noopener noreferrer" class="${ctaClass}">${ctaLabel}</a>`
+    : `<span class="card-cta cta-disabled">🔒 Demonstração sob consulta</span>`;
+
   const card = document.createElement("article");
   card.className = "project-card";
 
@@ -287,11 +430,12 @@ function createProjectCard(project) {
     </div>
 
     <div class="preview-box">
-      <img class="preview-img" loading="lazy" alt="Prévia de ${escapeHtml(project.title)}" />
-      <span class="preview-zoom-hint">🔍 Ampliar</span>
-      <div class="img-fallback" hidden>
-        <span class="img-fallback-icon">📷</span>
-        <span>Prévia em breve</span>
+      <img class="preview-img" loading="lazy" hidden alt="Prévia de ${escapeHtml(project.title)}" />
+      <span class="preview-zoom-hint" hidden>🔍 Ampliar</span>
+      <div class="img-fallback">
+        <span class="img-fallback-icon" aria-hidden="true">🖼️</span>
+        <span class="img-fallback-title">Prévia em breve</span>
+        <span class="img-fallback-sub">Captura de tela ainda não publicada</span>
       </div>
     </div>
 
@@ -303,44 +447,63 @@ function createProjectCard(project) {
     </div>
 
     ${updatesHtml}
-
-    ${
-      project.url
-        ? `<a href="${escapeHtml(project.url)}" target="_blank" rel="noopener noreferrer" class="${ctaClass}">${ctaLabel}</a>`
-        : `<span class="card-cta" style="opacity:0.6;cursor:default;">🔒 Demonstração sob consulta</span>`
-    }
+    ${ctaHtml}
   `;
 
   const imgEl = card.querySelector(".preview-img");
   const zoomHint = card.querySelector(".preview-zoom-hint");
   const fallbackEl = card.querySelector(".img-fallback");
+  const fallbackTitleEl = card.querySelector(".img-fallback-title");
   const tabBtns = card.querySelectorAll(".tab-btn");
 
   let currentView = "pc";
+  let loadToken = 0;
 
-  function showFallback() {
+  function showFallback(view) {
     imgEl.hidden = true;
     zoomHint.hidden = true;
+    fallbackTitleEl.textContent =
+      view === "pc" ? "Prévia PC em breve" : "Prévia Mobile em breve";
     fallbackEl.hidden = false;
+  }
+
+  function showImage() {
+    fallbackEl.hidden = true;
+    imgEl.hidden = false;
+    zoomHint.hidden = false;
   }
 
   function loadPreview(view) {
     currentView = view;
+    const token = ++loadToken;
     const rawUrl = view === "pc" ? project.img_pc : project.img_mobile;
 
+    showFallback(view);
+
     if (!rawUrl) {
-      showFallback();
+      imgEl.removeAttribute("src");
       return;
     }
 
     const version = project.updated_at || portfolioGeneratedAt;
-    fallbackEl.hidden = true;
-    imgEl.hidden = false;
-    zoomHint.hidden = false;
-    imgEl.src = withCacheBuster(rawUrl, version);
-  }
+    const src = withCacheBuster(rawUrl, version);
 
-  imgEl.addEventListener("error", showFallback);
+    imgEl.onload = () => {
+      if (token !== loadToken) return;
+      if (imgEl.naturalWidth > 0) showImage();
+    };
+    imgEl.onerror = () => {
+      if (token !== loadToken) return;
+      showFallback(view);
+    };
+
+    if (imgEl.getAttribute("src") === src && imgEl.complete && imgEl.naturalWidth > 0) {
+      showImage();
+      return;
+    }
+
+    imgEl.src = src;
+  }
 
   imgEl.addEventListener("click", () => {
     if (!imgEl.hidden && imgEl.src) {
@@ -351,6 +514,7 @@ function createProjectCard(project) {
 
   tabBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
+      if (btn.getAttribute("aria-selected") === "true") return;
       tabBtns.forEach((b) => b.setAttribute("aria-selected", "false"));
       btn.setAttribute("aria-selected", "true");
       loadPreview(btn.dataset.view);
@@ -363,15 +527,22 @@ function createProjectCard(project) {
 }
 
 /* =========================================================
-   FILTRAGEM & RENDERIZAÇÃO GERAL
+   FILTRAGEM & RENDERIZAÇÃO GERAL (3 SEÇÕES)
    ========================================================= */
+function getCategory(p) {
+  return p.category || p.status || "producao";
+}
+
 function updateFilterCounts() {
   document.getElementById("count-all").textContent = allProjects.length;
   document.getElementById("count-producao").textContent = allProjects.filter(
-    (p) => p.status === "producao"
+    (p) => getCategory(p) === "producao"
   ).length;
   document.getElementById("count-desenvolvimento").textContent = allProjects.filter(
-    (p) => p.status === "desenvolvimento"
+    (p) => getCategory(p) === "desenvolvimento"
+  ).length;
+  document.getElementById("count-pessoal").textContent = allProjects.filter(
+    (p) => getCategory(p) === "pessoal"
   ).length;
   document.getElementById("count-livre").textContent = allProjects.filter(
     (p) => p.access === "livre"
@@ -380,33 +551,45 @@ function updateFilterCounts() {
 
 function renderProjects() {
   const filtered = allProjects.filter((p) => {
+    const cat = getCategory(p);
     if (activeFilter === "all") return true;
-    if (activeFilter === "producao") return p.status === "producao";
-    if (activeFilter === "desenvolvimento") return p.status === "desenvolvimento";
     if (activeFilter === "livre") return p.access === "livre";
-    return true;
+    return cat === activeFilter;
   });
 
-  const prodList = filtered.filter((p) => p.status === "producao");
-  const devList = filtered.filter((p) => p.status === "desenvolvimento");
+  const prodList = filtered.filter((p) => getCategory(p) === "producao");
+  const devList = filtered.filter((p) => getCategory(p) === "desenvolvimento");
+  const personalList = filtered.filter((p) => getCategory(p) === "pessoal");
 
   const sectionProd = document.getElementById("section-producao");
   const sectionDev = document.getElementById("section-desenvolvimento");
-  const dividerSections = document.getElementById("divider-sections");
+  const sectionPersonal = document.getElementById("section-pessoal");
+  const divider1 = document.getElementById("divider-1");
+  const divider2 = document.getElementById("divider-2");
   const emptyState = document.getElementById("empty-state");
 
   const gridProd = document.getElementById("grid-producao");
   const gridDev = document.getElementById("grid-desenvolvimento");
+  const gridPersonal = document.getElementById("grid-pessoal");
 
   gridProd.innerHTML = "";
   gridDev.innerHTML = "";
+  gridPersonal.innerHTML = "";
 
   prodList.forEach((p) => gridProd.appendChild(createProjectCard(p)));
   devList.forEach((p) => gridDev.appendChild(createProjectCard(p)));
+  personalList.forEach((p) => gridPersonal.appendChild(createProjectCard(p)));
 
-  sectionProd.hidden = prodList.length === 0;
-  sectionDev.hidden = devList.length === 0;
-  dividerSections.hidden = prodList.length === 0 || devList.length === 0;
+  const hasProd = prodList.length > 0;
+  const hasDev = devList.length > 0;
+  const hasPersonal = personalList.length > 0;
+
+  sectionProd.hidden = !hasProd;
+  sectionDev.hidden = !hasDev;
+  sectionPersonal.hidden = !hasPersonal;
+
+  divider1.hidden = !(hasProd && (hasDev || hasPersonal));
+  divider2.hidden = !(hasDev && hasPersonal);
   emptyState.hidden = filtered.length > 0;
 }
 
@@ -459,6 +642,7 @@ async function loadPortfolioData() {
    ========================================================= */
 document.addEventListener("DOMContentLoaded", () => {
   initTheme();
+  initRadio();
   initLightbox();
   initFilters();
   loadPortfolioData();

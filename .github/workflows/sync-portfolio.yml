@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Atualizar data/projects.json e prévias
+      - name: Sincronizar projetos e imagens dedicadas
         env:
           GITHUB_USER: codebybueno
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -34,7 +34,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           if [[ -n $(git status --porcelain data/projects.json assets/) ]]; then
-            git add data/projects.json assets/
+            git add -A data/projects.json assets/
             git commit -m "chore: sincroniza projetos e prévias automaticamente"
             git push
           else

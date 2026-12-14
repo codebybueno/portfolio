@@ -1,81 +1,130 @@
 {
-  "generated_at": "2026-12-13T20:39:00Z",
+  "generated_at": "2026-12-13T22:25:00Z",
   "projects": [
     {
-      "slug": "gapp",
+      "slug": "gapp-cc-cme",
       "title": "🏥 GAPP CME",
+      "category": "producao",
       "status": "producao",
       "access": "restrito",
+      "order": 1,
       "description": "Aplicação central desenvolvida para apoiar a organização, controle e os fluxos de trabalho dentro da Central de Material e Esterilização.",
       "url": "https://gappcccme.streamlit.app/",
-      "stack": ["Python", "Streamlit"],
-      "img_pc": "./assets/gapp.jpg",
-      "img_mobile": "./assets/gapp_mobile.jpg",
+      "stack": [
+        "Python",
+        "Streamlit"
+      ],
+      "img_pc": "",
+      "img_mobile": "",
       "updated_at": null,
       "updates": []
     },
     {
-      "slug": "cmepedidos",
-      "title": "📋 CME Pedidos",
-      "status": "producao",
-      "access": "restrito",
-      "description": "Sistema voltado para agilizar o controle, registro e o gerenciamento de pedidos de materiais e insumos.",
-      "url": "https://cmepedidos.streamlit.app/",
-      "stack": ["Python", "Streamlit"],
-      "img_pc": "./assets/cmepedidos.jpg",
-      "img_mobile": "./assets/cmepedidos_mobile.jpg",
-      "updated_at": null,
-      "updates": []
-    },
-    {
-      "slug": "solicitacao",
-      "title": "🏢 Solicitação de Unidades",
-      "status": "producao",
-      "access": "restrito",
-      "description": "Interface intuitiva projetada para facilitar as solicitações de materiais vindas das diversas unidades do hospital para a CME.",
-      "url": "https://solicitacaounidades.streamlit.app/",
-      "stack": ["Python", "Streamlit"],
-      "img_pc": "./assets/solicitacao.jpg",
-      "img_mobile": "./assets/solicitacao_mobile.jpg",
-      "updated_at": null,
-      "updates": []
-    },
-    {
-      "slug": "zpl",
+      "slug": "gerador-zpl",
       "title": "🏷️ Gerador ZPL",
+      "category": "producao",
       "status": "producao",
       "access": "livre",
+      "order": 2,
       "description": "Ferramenta útil para geração e formatação de códigos ZPL (Zebra), facilitando a impressão de etiquetas de identificação.",
       "url": "https://geradorzpl.streamlit.app/",
-      "stack": ["Python", "Streamlit"],
-      "img_pc": "./assets/zpl.jpg",
-      "img_mobile": "./assets/zpl_mobile.jpg",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "ZPL"
+      ],
+      "img_pc": "",
+      "img_mobile": "",
       "updated_at": null,
       "updates": []
     },
     {
-      "slug": "track",
-      "title": "🔍 Track CME",
-      "status": "desenvolvimento",
-      "access": "restrito",
-      "description": "Sistema focado no rastreamento e acompanhamento detalhado de itens e processos dentro da CME, aumentando o controle operacional.",
-      "url": "https://trackcme.streamlit.app/",
-      "stack": ["Python", "Streamlit"],
-      "img_pc": "./assets/track.jpg",
-      "img_mobile": "./assets/track_mobile.jpg",
-      "updated_at": null,
-      "updates": []
-    },
-    {
-      "slug": "docflow",
+      "slug": "doc-flow-generator",
       "title": "📄 DocFlow",
+      "category": "desenvolvimento",
       "status": "desenvolvimento",
       "access": "livre",
-      "description": "Ferramenta projetada para automatizar a geração, organização e o fluxo de documentos e relatórios institucionais.",
+      "order": 1,
+      "description": "Ferramenta projetada para automatizar a geração, organização e o fluxo de documentos e relatórios.",
       "url": "https://docflowgenerator.streamlit.app/",
-      "stack": ["Python", "Streamlit"],
-      "img_pc": "./assets/docflow.jpg",
-      "img_mobile": "./assets/docflow_mobile.jpg",
+      "stack": [
+        "Python",
+        "Streamlit"
+      ],
+      "img_pc": "",
+      "img_mobile": "",
+      "updated_at": null,
+      "updates": []
+    },
+    {
+      "slug": "gloster-manager-pro",
+      "title": "🐦 Gloster Manager Pro",
+      "category": "desenvolvimento",
+      "status": "desenvolvimento",
+      "access": "restrito",
+      "order": 2,
+      "description": "Sistema de gestão em desenvolvimento para criadores de canários Gloster, focado em controle de plantel, ninhadas e genealogia.",
+      "url": "",
+      "stack": [
+        "Python",
+        "Streamlit"
+      ],
+      "img_pc": "",
+      "img_mobile": "",
+      "updated_at": null,
+      "updates": []
+    },
+    {
+      "slug": "bee-manager-pro",
+      "title": "🐝 Bee Manager Pro",
+      "category": "desenvolvimento",
+      "status": "desenvolvimento",
+      "access": "restrito",
+      "order": 3,
+      "description": "Aplicação voltada à meliponicultura (abelhas sem ferrão), auxiliando no acompanhamento de enxames, divisões e manejos.",
+      "url": "",
+      "stack": [
+        "Python",
+        "Streamlit"
+      ],
+      "img_pc": "",
+      "img_mobile": "",
+      "updated_at": null,
+      "updates": []
+    },
+    {
+      "slug": "the-legend-of-madson",
+      "title": "👻 The Legend of Madson",
+      "category": "pessoal",
+      "status": "desenvolvimento",
+      "access": "livre",
+      "order": 1,
+      "description": "Jogo autoral de terror ambientado em um hospital, explorando atmosfera sombria, narrativa e mecânicas interativas.",
+      "url": "",
+      "stack": [
+        "Game Dev",
+        "Web"
+      ],
+      "img_pc": "",
+      "img_mobile": "",
+      "updated_at": null,
+      "updates": []
+    },
+    {
+      "slug": "secret-room",
+      "title": "🛋️ Secret Room",
+      "category": "pessoal",
+      "status": "desenvolvimento",
+      "access": "restrito",
+      "order": 2,
+      "description": "Simulador interativo de um quarto de apartamento com objetos clicáveis, memórias personalizadas e um chat particular oculto.",
+      "url": "",
+      "stack": [
+        "Interativo",
+        "Web"
+      ],
+      "img_pc": "",
+      "img_mobile": "",
       "updated_at": null,
       "updates": []
     }

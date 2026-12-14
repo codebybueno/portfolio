@@ -1,5 +1,5 @@
 /* =========================================================
-   1. DESIGN TOKENS (Tema Claro como base + Tema Escuro)
+   1. DESIGN TOKENS (Tema Claro + Tema Escuro)
    ========================================================= */
 :root {
   --bg: #f8fafc;
@@ -21,6 +21,8 @@
   --badge-prod-text: #15803d;
   --badge-dev-bg: rgba(217, 119, 6, 0.14);
   --badge-dev-text: #b45309;
+  --badge-lab-bg: rgba(147, 51, 234, 0.12);
+  --badge-lab-text: #7e22ce;
   --badge-lock-bg: rgba(100, 116, 139, 0.14);
   --badge-lock-text: #475569;
   --badge-public-bg: rgba(2, 132, 199, 0.12);
@@ -51,6 +53,8 @@
   --badge-prod-text: #4ade80;
   --badge-dev-bg: rgba(245, 158, 11, 0.15);
   --badge-dev-text: #fbbf24;
+  --badge-lab-bg: rgba(192, 132, 252, 0.16);
+  --badge-lab-text: #d8b4fe;
   --badge-lock-bg: rgba(148, 163, 184, 0.16);
   --badge-lock-text: #cbd5e1;
   --badge-public-bg: rgba(56, 189, 248, 0.15);
@@ -67,6 +71,10 @@
 *::before,
 *::after {
   box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
 }
 
 html {
@@ -97,7 +105,7 @@ body {
 }
 
 /* =========================================================
-   3. TOPBAR & SELETOR DE TEMA
+   3. TOPBAR, RÁDIO DISCRETA & SELETOR DE TEMA
    ========================================================= */
 .topbar {
   position: sticky;
@@ -114,6 +122,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 10px;
 }
 
 .brand {
@@ -125,6 +134,7 @@ body {
   font-weight: 700;
   font-size: 0.95rem;
   letter-spacing: -0.01em;
+  white-space: nowrap;
 }
 
 .brand-dot {
@@ -135,31 +145,78 @@ body {
   box-shadow: 0 0 8px rgba(56, 189, 248, 0.7);
 }
 
-.theme-toggle {
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.radio-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.topbar-btn {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 12px;
+  padding: 6px 11px;
   border-radius: 999px;
   border: 1px solid var(--border);
   background-color: var(--surface);
   color: var(--text);
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 600;
   cursor: pointer;
-  transition: border-color 0.2s ease, transform 0.15s ease;
+  white-space: nowrap;
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.15s ease;
 }
 
-.theme-toggle:hover {
+.topbar-btn:hover {
   border-color: #38bdf8;
 }
 
-.theme-toggle:active {
+.topbar-btn:active {
   transform: scale(0.97);
 }
 
+.topbar-btn-icon {
+  padding: 6px 9px;
+}
+
+.topbar-btn.is-playing {
+  border-color: #38bdf8;
+  background-color: var(--accent-soft);
+}
+
+.radio-dot {
+  display: none;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #22c55e;
+  box-shadow: 0 0 6px #22c55e;
+  animation: pulse-dot 1.4s ease-in-out infinite;
+}
+
+.topbar-btn.is-playing .radio-dot {
+  display: inline-block;
+}
+
+@keyframes pulse-dot {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.8);
+  }
+}
+
 /* =========================================================
-   4. HERO & SOBRE
+   4. HERO, LINKS SOCIAIS & SOBRE
    ========================================================= */
 .hero {
   text-align: center;
@@ -181,14 +238,49 @@ body {
   font-size: 0.98rem;
 }
 
+.social-links {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.social-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.84rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.social-pill:hover {
+  border-color: #38bdf8;
+  color: var(--text);
+  background-color: var(--accent-soft);
+}
+
 .about h2,
 .section-title,
 .philosophy h2 {
-  margin: 0 0 0.9rem 0;
+  margin: 0 0 0.75rem 0;
   font-size: 1.35rem;
   font-weight: 700;
   letter-spacing: -0.015em;
   line-height: 1.3;
+}
+
+.section-subtitle {
+  margin: -0.35rem 0 1rem 0;
+  color: var(--text-muted);
+  font-size: 0.88rem;
 }
 
 .about p {
@@ -311,6 +403,11 @@ body {
   color: var(--badge-dev-text);
 }
 
+.badge-lab {
+  background-color: var(--badge-lab-bg);
+  color: var(--badge-lab-text);
+}
+
 .badge-lock {
   background-color: var(--badge-lock-bg);
   color: var(--badge-lock-text);
@@ -398,20 +495,43 @@ body {
 
 .img-fallback {
   height: 100%;
+  width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 4px;
+  gap: 6px;
+  padding: 16px;
+  text-align: center;
   color: var(--text-muted);
   font-size: 0.82rem;
+  background-color: var(--surface-subtle);
+  background-image: radial-gradient(var(--border) 1px, transparent 1px);
+  background-size: 16px 16px;
 }
 
 .img-fallback-icon {
-  font-size: 1.5rem;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
 }
 
-/* Descrição */
+.img-fallback-title {
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.img-fallback-sub {
+  font-size: 0.72rem;
+  opacity: 0.8;
+}
+
 .card-desc {
   margin: 2px 0 0 0;
   font-size: 0.88rem;
@@ -419,7 +539,6 @@ body {
   line-height: 1.5;
 }
 
-/* Metadados (Stack + Atualização) */
 .card-meta {
   display: flex;
   flex-wrap: wrap;
@@ -452,7 +571,6 @@ body {
   white-space: nowrap;
 }
 
-/* Changelog expansível */
 .card-updates {
   border-top: 1px solid var(--border);
   padding-top: 8px;
@@ -484,7 +602,6 @@ body {
   font-size: 0.72rem;
 }
 
-/* Botão Principal do Card */
 .card-cta {
   display: inline-flex;
   align-items: center;
@@ -513,6 +630,13 @@ body {
   background-color: var(--free-hover);
 }
 
+.card-cta.cta-disabled {
+  background-color: var(--surface-subtle);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  cursor: default;
+}
+
 /* =========================================================
    7. FORMAÇÃO, RODAPÉ & ESTADO VAZIO
    ========================================================= */
@@ -539,7 +663,7 @@ body {
 }
 
 .footer-note {
-  margin: 0 0 10px 0;
+  margin: 0 0 12px 0;
   color: var(--text-muted);
   font-size: 0.88rem;
 }
@@ -562,8 +686,28 @@ body {
   background-color: var(--accent-soft);
 }
 
+.footer-social {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.footer-social a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer-social a:hover {
+  color: #38bdf8;
+}
+
 .sync-info {
-  margin: 18px 0 0 0;
+  margin: 14px 0 0 0;
   font-size: 0.74rem;
   color: var(--text-muted);
   opacity: 0.8;
@@ -701,5 +845,16 @@ body {
 
   .preview-zoom-hint {
     opacity: 0.9;
+  }
+}
+
+@media (max-width: 440px) {
+  .topbar-btn {
+    padding: 6px 9px;
+    font-size: 0.76rem;
+  }
+
+  #theme-label {
+    display: none;
   }
 }
