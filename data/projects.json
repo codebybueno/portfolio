@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:00:19.544720Z",
+  "generated_at": "2026-12-15T05:39:38.899056Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -51,8 +51,8 @@
         "Python",
         "Streamlit"
       ],
-      "img_pc": "",
-      "img_mobile": "",
+      "img_pc": "./assets/mapa-gestor/preview-pc.jpg",
+      "img_mobile": "./assets/mapa-gestor/preview-mobile.jpg",
       "updated_at": "2026-12-12T22:24:57Z",
       "updates": [
         {
@@ -84,8 +84,8 @@
         "Python",
         "Streamlit"
       ],
-      "img_pc": "",
-      "img_mobile": "",
+      "img_pc": "./assets/mapa-opme/preview-pc.jpg",
+      "img_mobile": "./assets/mapa-opme/preview-mobile.jpg",
       "updated_at": "2026-09-21T19:05:52Z",
       "updates": [
         {
@@ -118,8 +118,8 @@
         "Strreamlit",
         "Zpl"
       ],
-      "img_pc": "",
-      "img_mobile": "",
+      "img_pc": "./assets/gerador-zpl/preview-pc.jpg",
+      "img_mobile": "./assets/gerador-zpl/preview-mobile.jpg",
       "updated_at": "2026-12-13T00:19:14Z",
       "updates": [
         {
@@ -150,8 +150,8 @@
         "Qrcode Generator",
         "Streamlit"
       ],
-      "img_pc": "",
-      "img_mobile": "",
+      "img_pc": "./assets/gerador-qr/preview-pc.jpg",
+      "img_mobile": "./assets/gerador-qr/preview-mobile.jpg",
       "updated_at": "2026-09-12T16:25:31Z",
       "updates": [
         {
@@ -182,8 +182,8 @@
         "Python",
         "Streamlit"
       ],
-      "img_pc": "",
-      "img_mobile": "",
+      "img_pc": "./assets/apis-life/preview-pc.jpg",
+      "img_mobile": "./assets/apis-life/preview-mobile.jpg",
       "updated_at": "2026-09-22T09:06:12Z",
       "updates": [
         {
@@ -215,8 +215,8 @@
         "Python",
         "Streamlit"
       ],
-      "img_pc": "",
-      "img_mobile": "",
+      "img_pc": "./assets/cme-online/preview-pc.jpg",
+      "img_mobile": "./assets/cme-online/preview-mobile.jpg",
       "updated_at": "2026-09-25T23:51:59Z",
       "updates": [
         {
@@ -251,8 +251,8 @@
         "Sheetsjs",
         "Typescript"
       ],
-      "img_pc": "",
-      "img_mobile": "",
+      "img_pc": "./assets/cme-web/preview-pc.jpg",
+      "img_mobile": "./assets/cme-web/preview-mobile.jpg",
       "updated_at": "2026-12-07T15:47:51Z",
       "updates": [
         {
@@ -279,8 +279,8 @@
         "Python",
         "Streamlit"
       ],
-      "img_pc": "",
-      "img_mobile": "",
+      "img_pc": "./assets/doc-flow-generator/preview-pc.jpg",
+      "img_mobile": "./assets/doc-flow-generator/preview-mobile.jpg",
       "updated_at": "2026-09-11T10:50:12Z",
       "updates": [
         {
@@ -311,8 +311,8 @@
         "Python",
         "Streamlit"
       ],
-      "img_pc": "",
-      "img_mobile": "",
+      "img_pc": "./assets/gloster-manager-pro/preview-pc.jpg",
+      "img_mobile": "./assets/gloster-manager-pro/preview-mobile.jpg",
       "updated_at": "2026-12-14T23:18:56Z",
       "updates": [
         {
@@ -370,8 +370,8 @@
         "Recipies",
         "Streamlit"
       ],
-      "img_pc": "",
-      "img_mobile": "",
+      "img_pc": "./assets/receitas-da-familia/preview-pc.jpg",
+      "img_mobile": "./assets/receitas-da-familia/preview-mobile.jpg",
       "updated_at": "2026-09-22T22:00:34Z",
       "updates": [
         {
@@ -440,8 +440,8 @@
         "Python",
         "Vite"
       ],
-      "img_pc": "",
-      "img_mobile": "",
+      "img_pc": "./assets/the-legend-of-madson/preview-pc.jpg",
+      "img_mobile": "./assets/the-legend-of-madson/preview-mobile.jpg",
       "updated_at": "2026-12-11T23:28:44Z",
       "updates": [
         {
