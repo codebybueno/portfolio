@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:20:08.606301Z",
+  "generated_at": "2026-12-15T00:00:19.544720Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -18,10 +18,14 @@
         "Python",
         "Streamlit"
       ],
-      "img_pc": "",
-      "img_mobile": "",
-      "updated_at": "2026-12-12T09:14:32Z",
+      "img_pc": "./assets/gapp-cc-cme/preview-pc.jpg",
+      "img_mobile": "./assets/gapp-cc-cme/preview-mobile.jpg",
+      "updated_at": "2026-12-14T23:59:16Z",
       "updates": [
+        {
+          "message": "Adicionado imagens de preview desktop e mobile",
+          "date": "2026-12-14T23:59:06Z"
+        },
         {
           "message": "feat(ml,copiloto): sugere NE1012 (Coordotomia) e NE2017 (Denervacao) para manipulacao articular isolada preservando travas clinicas",
           "date": "2026-12-12T09:14:30Z"
@@ -29,10 +33,6 @@
         {
           "message": "release: GAPP-CC-CME v4.3.7 + Copiloto SIAF v5.8.7 (Scroll livre na aba CME no Modo Dock e fallback automatico de sugestao ML >=70% na Programacao Padrao A4 com selo SUGESTAO XX%)",
           "date": "2026-12-12T08:10:15Z"
-        },
-        {
-          "message": "release: GAPP-CC-CME v4.3.6 + Copiloto SIAF v5.8.6 (Vocabulario Unico Python->JSON->JS, trava MAT:ADULTO, Alertas Clinicos Via/Otica + Auditoria de Codigos, Ureteroscopio por sexo no A4, Gerador de Secrets com usuarios ativos, De/Para SIAF->GAPP e Backup da Memoria)",
-          "date": "2026-12-12T06:25:51Z"
         }
       ]
     },
