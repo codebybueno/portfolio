@@ -430,7 +430,7 @@ function createProjectCard(project) {
     </div>
 
     <div class="preview-box">
-      <img class="preview-img" loading="lazy" hidden alt="Prévia de ${escapeHtml(project.title)}" />
+      <img class="preview-img" hidden alt="Prévia de ${escapeHtml(project.title)}" />
       <span class="preview-zoom-hint" hidden>🔍 Ampliar</span>
       <div class="img-fallback">
         <span class="img-fallback-icon" aria-hidden="true">🖼️</span>
@@ -488,21 +488,21 @@ function createProjectCard(project) {
     const version = project.updated_at || portfolioGeneratedAt;
     const src = withCacheBuster(rawUrl, version);
 
-    imgEl.onload = () => {
+    const preloader = new Image();
+    preloader.onload = () => {
       if (token !== loadToken) return;
-      if (imgEl.naturalWidth > 0) showImage();
+      if (preloader.naturalWidth > 0) {
+        imgEl.src = src;
+        showImage();
+      } else {
+        showFallback(view);
+      }
     };
-    imgEl.onerror = () => {
+    preloader.onerror = () => {
       if (token !== loadToken) return;
       showFallback(view);
     };
-
-    if (imgEl.getAttribute("src") === src && imgEl.complete && imgEl.naturalWidth > 0) {
-      showImage();
-      return;
-    }
-
-    imgEl.src = src;
+    preloader.src = src;
   }
 
   imgEl.addEventListener("click", () => {
