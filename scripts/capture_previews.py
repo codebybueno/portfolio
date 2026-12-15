@@ -1,10 +1,10 @@
 import json
 import os
 import sys
+from datetime import datetime, timezone
 from playwright.sync_api import sync_playwright
 
 FORCE = "--force" in sys.argv
-INCLUDE_RESTRICTED = "--include-restricted" in sys.argv
 PROJECTS_FILE = "data/projects.json"
 
 
@@ -68,14 +68,9 @@ def main():
         for project in data.get("projects", []):
             slug = project["slug"]
             url = (project.get("url") or "").strip()
-            access = project.get("access", "restrito")
 
             if not url:
                 print(f"⏭️ {slug}: sem URL configurada, pulando.")
-                continue
-
-            if access != "livre" and not INCLUDE_RESTRICTED:
-                print(f"🔒 {slug}: projeto restrito (mantendo prints manuais de docs/).")
                 continue
 
             out_dir = os.path.join("assets", slug)
@@ -102,6 +97,7 @@ def main():
         browser.close()
 
     if updated:
+        data["generated_at"] = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
         with open(PROJECTS_FILE, "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=2)
         print("🎉 Capturas finalizadas e data/projects.json atualizado.")

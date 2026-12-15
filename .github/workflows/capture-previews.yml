@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       force:
-        description: "Sobrescrever prévias já existentes dos projetos livres?"
+        description: "Sobrescrever prévias já existentes (inclusive restritos)?"
         required: false
         default: "false"
         type: choice
