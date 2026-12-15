@@ -976,3 +976,52 @@ body {
   opacity: 1;
   transform: translateX(-50%) translateY(0);
 }
+
+/* =========================================================
+   11. LAYOUT WIDESCREEN & ATMOSFERA v2.2
+   ========================================================= */
+
+/* Garante que o atributo hidden sempre vença display: flex/block */
+[hidden] {
+  display: none !important;
+}
+
+/* Fundo com atmosfera sutil (brilho no topo + dot-grid discreto) */
+body {
+  background-image:
+    radial-gradient(ellipse 80% 45% at 50% -10%, rgba(56, 189, 248, 0.14), transparent 70%),
+    radial-gradient(rgba(148, 163, 184, 0.14) 1px, transparent 1px);
+  background-size: 100% 100%, 26px 26px;
+  background-attachment: fixed;
+}
+
+[data-theme="light"] body {
+  background-image:
+    radial-gradient(ellipse 80% 45% at 50% -10%, rgba(2, 132, 199, 0.09), transparent 70%),
+    radial-gradient(rgba(15, 23, 42, 0.07) 1px, transparent 1px);
+}
+
+/* Aproveita melhor monitores desktop sem quebrar leitura de texto */
+@media (min-width: 1160px) {
+  .container {
+    max-width: 1280px;
+    padding: 0 32px;
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .about p,
+  .info-box {
+    max-width: 920px;
+  }
+}
+
+/* Em telas ultra-wide (2K/4K), evita esticar demais */
+@media (min-width: 1540px) {
+  .container {
+    max-width: 1360px;
+  }
+}

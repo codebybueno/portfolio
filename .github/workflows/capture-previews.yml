@@ -1,0 +1,57 @@
+name: Capturar Prévias Automáticas (PC e Mobile)
+
+on:
+  schedule:
+    # Roda todo domingo às 03:00 UTC (00:00 BRT)
+    - cron: "0 3 * * 0"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Sobrescrever prévias já existentes dos projetos livres?"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+
+permissions:
+  contents: write
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar Playwright e Chromium
+        run: |
+          pip install playwright
+          playwright install chromium
+          playwright install-deps chromium
+
+      - name: Capturar screenshots PC e Mobile
+        run: |
+          ARGS=""
+          if [ "${{ github.event.inputs.force }}" = "true" ]; then
+            ARGS="--force"
+          fi
+          python scripts/capture_previews.py $ARGS
+
+      - name: Commitar novas prévias
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if [[ -n $(git status --porcelain assets/ data/projects.json) ]]; then
+            git add assets/ data/projects.json
+            git commit -m "chore: atualiza prévias automáticas PC e Mobile"
+            git push
+          else
+            echo "Nenhuma imagem nova gerada."
+          fi
