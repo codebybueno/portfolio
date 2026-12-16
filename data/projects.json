@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:24:11.885890Z",
+  "generated_at": "2026-12-16T16:29:37.021085Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -8,7 +8,7 @@
       "status": "producao",
       "access": "restrito",
       "order": 1,
-      "description": "Plataforma hospitalar para CME e Centro Cirúrgico (v4.3.7) com cruzamento de Mapas x GAPP (418 kits), bloqueio de erros clínicos, proteção LGPD 100% no navegador (SheetJS + pdf-lib), geração de PDFs/Mapas por Escala e Copiloto SIAF offline (v5.8.7).",
+      "description": "Plataforma hospitalar para CME e Centro Cirúrgico (v4.3.9) com cruzamento de Mapas x GAPP (418 kits), bloqueio de erros clínicos, proteção LGPD 100% no navegador (SheetJS + pdf-lib), geração de PDFs/Mapas por Escala, Copiloto SIAF CME (v5.8.9) e Copiloto SIAF OPME (v1.2.0).",
       "url": "https://gappcccme.streamlit.app",
       "stack": [
         "Healthcare",
@@ -20,19 +20,19 @@
       ],
       "img_pc": "./assets/gapp-cc-cme/preview-pc.jpg",
       "img_mobile": "./assets/gapp-cc-cme/preview-mobile.jpg",
-      "updated_at": "2026-12-14T23:59:16Z",
+      "updated_at": "2026-12-16T13:06:36Z",
       "updates": [
         {
-          "message": "Adicionado imagens de preview desktop e mobile",
-          "date": "2026-12-14T23:59:06Z"
+          "message": "Atualizado README.md",
+          "date": "2026-12-16T13:06:29Z"
         },
         {
-          "message": "feat(ml,copiloto): sugere NE1012 (Coordotomia) e NE2017 (Denervacao) para manipulacao articular isolada preservando travas clinicas",
-          "date": "2026-12-12T09:14:30Z"
+          "message": "fix(opme,ci): padroniza largura/Dock igual ao Copiloto SIAF (425px + 352/372/396px), exibe apenas Nominal/Permanente sem Sim/Nao/DRT e inclui OPME no workflow de release",
+          "date": "2026-12-16T12:37:18Z"
         },
         {
-          "message": "release: GAPP-CC-CME v4.3.7 + Copiloto SIAF v5.8.7 (Scroll livre na aba CME no Modo Dock e fallback automatico de sugestao ML >=70% na Programacao Padrao A4 com selo SUGESTAO XX%)",
-          "date": "2026-12-12T08:10:15Z"
+          "message": "release: GAPP-CC-CME v4.3.9 + Copiloto SIAF v5.8.9 + Copiloto OPME Reprocessavel v1.2.0 (varredura real OPME, filtro por fornecedor, aba Diagnostico LGPD com pilula de validade, testador de validade no Simulador e README atualizado)",
+          "date": "2026-12-16T11:25:55Z"
         }
       ]
     },
