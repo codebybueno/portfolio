@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:29:37.021085Z",
+  "generated_at": "2026-12-16T23:38:48.506835Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -53,19 +53,19 @@
       ],
       "img_pc": "./assets/mapa-gestor/preview-pc.jpg",
       "img_mobile": "./assets/mapa-gestor/preview-mobile.jpg",
-      "updated_at": "2026-12-12T22:24:57Z",
+      "updated_at": "2026-12-16T22:05:19Z",
       "updates": [
+        {
+          "message": "feat(parser): promove kits cardiaca para Caixas CME, destaca multiplos codigos em negrito e alerta paciente duplicado (v2.5)",
+          "date": "2026-12-16T22:05:17Z"
+        },
+        {
+          "message": "fix: remove sobreposicao nos KPI cards mobile e calcula altura exata de linhas no PDF, Padronização do tema (v2.4.4)",
+          "date": "2026-12-16T21:30:41Z"
+        },
         {
           "message": "feat: reformula Mapa Gestor v2.3 no estilo GAPP-CC-CME com separacao CME/OPME e PDFs por setor",
           "date": "2026-12-12T22:24:55Z"
-        },
-        {
-          "message": "fix(parser/ui): corrige limpeza de sufixos, suporte a Dark/Light e unificação de dados",
-          "date": "2026-09-18T21:04:16Z"
-        },
-        {
-          "message": "fix: corrige duplicidades, limpeza de ruído no parser e layout do PDF/Dashboard",
-          "date": "2026-09-18T20:37:52Z"
         }
       ]
     },
@@ -442,8 +442,12 @@
       ],
       "img_pc": "./assets/the-legend-of-madson/preview-pc.jpg",
       "img_mobile": "./assets/the-legend-of-madson/preview-mobile.jpg",
-      "updated_at": "2026-12-15T22:34:54Z",
+      "updated_at": "2026-12-16T22:10:42Z",
       "updates": [
+        {
+          "message": "fix: exibe atraso da logo e press start apenas na primeira entrada do menu",
+          "date": "2026-12-16T22:10:40Z"
+        },
         {
           "message": "chore: remove midi intermediario e .gitkeep redundante de sfx",
           "date": "2026-12-15T22:34:53Z"
@@ -451,10 +455,6 @@
         {
           "message": "chore: renomeia efeito 16-bit para lua_de_cristal_16bit em sfx",
           "date": "2026-12-15T22:30:23Z"
-        },
-        {
-          "message": "chore: padroniza source-assets de bosses, audio, portraits e ui",
-          "date": "2026-12-15T22:20:51Z"
         }
       ]
     }
