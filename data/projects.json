@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:08:08.125994Z",
+  "generated_at": "2026-12-16T05:24:11.885890Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -442,19 +442,19 @@
       ],
       "img_pc": "./assets/the-legend-of-madson/preview-pc.jpg",
       "img_mobile": "./assets/the-legend-of-madson/preview-mobile.jpg",
-      "updated_at": "2026-12-11T23:28:44Z",
+      "updated_at": "2026-12-15T22:34:54Z",
       "updates": [
         {
-          "message": "perf(gameplay): calibra agilidade, pulo e responsividade mobile para escala 0.54",
-          "date": "2026-12-11T23:28:42Z"
+          "message": "chore: remove midi intermediario e .gitkeep redundante de sfx",
+          "date": "2026-12-15T22:34:53Z"
         },
         {
-          "message": "fix(art): ajusta escala unificada (0.54) e paridade de altura no agachamento",
-          "date": "2026-12-11T23:08:51Z"
+          "message": "chore: renomeia efeito 16-bit para lua_de_cristal_16bit em sfx",
+          "date": "2026-12-15T22:30:23Z"
         },
         {
-          "message": "feat(art): reformulação visual 32-bit HD (Madson, Forma Maldição, Guitarra e Códex) e ajustes de gameplay",
-          "date": "2026-12-11T20:54:09Z"
+          "message": "chore: padroniza source-assets de bosses, audio, portraits e ui",
+          "date": "2026-12-15T22:20:51Z"
         }
       ]
     }
