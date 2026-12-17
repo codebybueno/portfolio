@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:54:26.409110Z",
+  "generated_at": "2026-12-17T12:04:43.385500Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -442,19 +442,19 @@
       ],
       "img_pc": "./assets/the-legend-of-madson/preview-pc.jpg",
       "img_mobile": "./assets/the-legend-of-madson/preview-mobile.jpg",
-      "updated_at": "2026-12-16T22:10:42Z",
+      "updated_at": "2026-12-17T11:22:29Z",
       "updates": [
         {
-          "message": "fix: exibe atraso da logo e press start apenas na primeira entrada do menu",
-          "date": "2026-12-16T22:10:40Z"
+          "message": "feat: conclui cenarios HD CC/UTI, atualiza lixeira perfuro e ajusta sincronia do carrinho em run",
+          "date": "2026-12-17T11:22:26Z"
         },
         {
-          "message": "chore: remove midi intermediario e .gitkeep redundante de sfx",
-          "date": "2026-12-15T22:34:53Z"
+          "message": "feat: conclui cenarios HD CC/UTI, overlay da mao e calibracao de interacoes do Madson",
+          "date": "2026-12-17T10:59:08Z"
         },
         {
-          "message": "chore: renomeia efeito 16-bit para lua_de_cristal_16bit em sfx",
-          "date": "2026-12-15T22:30:23Z"
+          "message": "feat: conclui cenarios HD do Centro Cirurgico e UTI e atualiza icone PWA",
+          "date": "2026-12-17T09:11:53Z"
         }
       ]
     }
