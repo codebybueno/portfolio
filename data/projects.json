@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:05:54.139369Z",
+  "generated_at": "2026-12-18T21:25:44.833604Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -442,19 +442,19 @@
       ],
       "img_pc": "./assets/the-legend-of-madson/preview-pc.jpg",
       "img_mobile": "./assets/the-legend-of-madson/preview-mobile.jpg",
-      "updated_at": "2026-12-17T22:02:35Z",
+      "updated_at": "2026-12-18T18:57:11Z",
       "updates": [
+        {
+          "message": "feat(sprint2): melhora game feel do combo, dash-cancel, DPS das armas e botao ACAO contextual",
+          "date": "2026-12-18T18:57:10Z"
+        },
+        {
+          "message": "fix(sprint1): ativa autosave real, remove stun da Bilisse, corrige porta da Copa, air-attack, depths e leaks",
+          "date": "2026-12-18T18:45:38Z"
+        },
         {
           "message": "feat: conclui D'Black HD, corrige madson-interaction, escala de summon/upgrades e soltar carrinho",
           "date": "2026-12-17T22:02:33Z"
-        },
-        {
-          "message": "feat: conclui D'Black HD completo, corrige madson-interaction e remove assets legados",
-          "date": "2026-12-17T21:28:27Z"
-        },
-        {
-          "message": "feat: conclui cenarios HD CC/UTI, atualiza lixeira perfuro e ajusta sincronia do carrinho em run",
-          "date": "2026-12-17T11:22:26Z"
         }
       ]
     }
