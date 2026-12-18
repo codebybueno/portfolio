@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:37:52.779805Z",
+  "generated_at": "2026-12-18T03:11:01.562746Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -442,8 +442,12 @@
       ],
       "img_pc": "./assets/the-legend-of-madson/preview-pc.jpg",
       "img_mobile": "./assets/the-legend-of-madson/preview-mobile.jpg",
-      "updated_at": "2026-12-17T21:28:57Z",
+      "updated_at": "2026-12-17T22:02:35Z",
       "updates": [
+        {
+          "message": "feat: conclui D'Black HD, corrige madson-interaction, escala de summon/upgrades e soltar carrinho",
+          "date": "2026-12-17T22:02:33Z"
+        },
         {
           "message": "feat: conclui D'Black HD completo, corrige madson-interaction e remove assets legados",
           "date": "2026-12-17T21:28:27Z"
@@ -451,10 +455,6 @@
         {
           "message": "feat: conclui cenarios HD CC/UTI, atualiza lixeira perfuro e ajusta sincronia do carrinho em run",
           "date": "2026-12-17T11:22:26Z"
-        },
-        {
-          "message": "feat: conclui cenarios HD CC/UTI, overlay da mao e calibracao de interacoes do Madson",
-          "date": "2026-12-17T10:59:08Z"
         }
       ]
     }
