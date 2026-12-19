@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:13:58.393677Z",
+  "generated_at": "2026-12-19T16:15:40.865677Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -442,19 +442,19 @@
       ],
       "img_pc": "./assets/the-legend-of-madson/preview-pc.jpg",
       "img_mobile": "./assets/the-legend-of-madson/preview-mobile.jpg",
-      "updated_at": "2026-12-18T18:57:11Z",
+      "updated_at": "2026-12-19T15:13:23Z",
       "updates": [
         {
-          "message": "feat(sprint2): melhora game feel do combo, dash-cancel, DPS das armas e botao ACAO contextual",
-          "date": "2026-12-18T18:57:10Z"
+          "message": "feat(fuleira): integra spritesheet HD (13 animacoes, escala 0.54) e padroniza retratos circulares do HUD e menu Pausa",
+          "date": "2026-12-19T15:13:11Z"
         },
         {
-          "message": "fix(sprint1): ativa autosave real, remove stun da Bilisse, corrige porta da Copa, air-attack, depths e leaks",
-          "date": "2026-12-18T18:45:38Z"
+          "message": "chore(sprint3): retratos circulares HD, telecinese no pulo, audio 15% e midia comprimida",
+          "date": "2026-12-19T13:38:27Z"
         },
         {
-          "message": "feat: conclui D'Black HD, corrige madson-interaction, escala de summon/upgrades e soltar carrinho",
-          "date": "2026-12-17T22:02:33Z"
+          "message": "feat(sprint3): restringe arsenal ao Madson/Maldicao com garras, cria acoes CME/carrinho universais, otimiza build e define musica inicial em 15%",
+          "date": "2026-12-19T13:09:46Z"
         }
       ]
     }
