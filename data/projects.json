@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:24:06.164433Z",
+  "generated_at": "2026-12-20T16:30:57.770207Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -8,7 +8,7 @@
       "status": "producao",
       "access": "restrito",
       "order": 1,
-      "description": "Plataforma hospitalar para CME e Centro Cirúrgico (v4.3.9) com cruzamento de Mapas x GAPP (418 kits), bloqueio de erros clínicos, proteção LGPD 100% no navegador (SheetJS + pdf-lib), geração de PDFs/Mapas por Escala, Copiloto SIAF CME (v5.9.0) e Copiloto SIAF OPME (v1.2.0).",
+      "description": "Plataforma hospitalar para CME e Centro Cirúrgico (v4.3.9) com cruzamento de Mapas x GAPP (418 kits), bloqueio de erros clínicos, proteção LGPD 100% no navegador (SheetJS + pdf-lib), geração de PDFs/Mapas por Escala, Copiloto SIAF CME (v5.10.0) e Copiloto SIAF OPME (v1.2.0).",
       "url": "https://gappcccme.streamlit.app",
       "stack": [
         "Healthcare",
