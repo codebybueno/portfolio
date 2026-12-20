@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:42:12.232851Z",
+  "generated_at": "2026-12-20T02:49:10.035164Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -442,19 +442,19 @@
       ],
       "img_pc": "./assets/the-legend-of-madson/preview-pc.jpg",
       "img_mobile": "./assets/the-legend-of-madson/preview-mobile.jpg",
-      "updated_at": "2026-12-19T15:13:23Z",
+      "updated_at": "2026-12-20T00:06:40Z",
       "updates": [
+        {
+          "message": "feat(bueno): integra Bueno Base HD (13 animacoes, escala 0.54) e conclui todo o elenco base em 32-bit HD",
+          "date": "2026-12-20T00:06:15Z"
+        },
+        {
+          "message": "feat(rr): integra spritesheet HD (13 animacoes, escala 0.54), remove sheets legados de transformacao e aplica VFX exclusivos por heroi",
+          "date": "2026-12-19T20:53:48Z"
+        },
         {
           "message": "feat(fuleira): integra spritesheet HD (13 animacoes, escala 0.54) e padroniza retratos circulares do HUD e menu Pausa",
           "date": "2026-12-19T15:13:11Z"
-        },
-        {
-          "message": "chore(sprint3): retratos circulares HD, telecinese no pulo, audio 15% e midia comprimida",
-          "date": "2026-12-19T13:38:27Z"
-        },
-        {
-          "message": "feat(sprint3): restringe arsenal ao Madson/Maldicao com garras, cria acoes CME/carrinho universais, otimiza build e define musica inicial em 15%",
-          "date": "2026-12-19T13:09:46Z"
         }
       ]
     }
