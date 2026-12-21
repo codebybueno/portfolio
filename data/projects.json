@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:55:32.743759Z",
+  "generated_at": "2026-12-21T03:05:27.852689Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -8,7 +8,7 @@
       "status": "producao",
       "access": "restrito",
       "order": 1,
-      "description": "Plataforma hospitalar para CME e Centro Cirúrgico (v4.3.9) com cruzamento de Mapas x GAPP (418 kits), bloqueio de erros clínicos, proteção LGPD 100% no navegador (SheetJS + pdf-lib), geração de PDFs/Mapas por Escala, Copiloto SIAF CME (v5.10.0) e Copiloto SIAF OPME (v1.2.0).",
+      "description": "Plataforma hospitalar para CME e Centro Cirúrgico (v4.3.9) com cruzamento de Mapas x GAPP (418 kits), bloqueio de erros clínicos, proteção LGPD 100% no navegador (SheetJS + pdf-lib), geração de PDFs/Mapas por Escala, Copiloto SIAF CME (v5.11.0) e Copiloto SIAF OPME (v1.2.0).",
       "url": "https://gappcccme.streamlit.app",
       "stack": [
         "Healthcare",
@@ -20,19 +20,19 @@
       ],
       "img_pc": "./assets/gapp-cc-cme/preview-pc.jpg",
       "img_mobile": "./assets/gapp-cc-cme/preview-mobile.jpg",
-      "updated_at": "2026-12-20T09:20:08Z",
+      "updated_at": "2026-12-21T02:18:57Z",
       "updates": [
+        {
+          "message": "fix(copiloto,cme): polimento desktop v5.11.0 (veu sobre tela cheia, OR1010 sem falso alerta otica, transcricoes/empresas limpas, badge ja lancado e rodape equilibrado)",
+          "date": "2026-12-21T02:18:54Z"
+        },
+        {
+          "message": "feat(copiloto,cme): v5.11.0 tela cheia, extensao MV3 sincronizada, rodape Enfermeiro A4, nomes limpos de empresas no XLSX e fix temLatex/sexo",
+          "date": "2026-12-20T23:01:59Z"
+        },
         {
           "message": "fix(copiloto): v5.9.0 corrige coluna QTD na ficha robotica A4 (colgroup 11.5mm), elimina sobreposicao LGPD x contador e melhora tipografia/contraste",
           "date": "2026-12-20T09:20:05Z"
-        },
-        {
-          "message": "feat(copiloto): modo tela cheia 3 colunas (Mapa + Espelho CME + Outras Areas) com persistencia opcional e aviso de sugestao apenas quando SIAF vazio",
-          "date": "2026-12-20T08:44:00Z"
-        },
-        {
-          "message": "feat(copiloto): adiciona Mapa do Enfermeiro .xlsx offline, layout A4 4 blocos para cirurgia robotica e foco na aba clicada em Outras Areas",
-          "date": "2026-12-20T05:21:26Z"
         }
       ]
     },
