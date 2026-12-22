@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:55:19.864020Z",
+  "generated_at": "2026-12-22T04:50:54.740837Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -396,7 +396,7 @@
       "access": "restrito",
       "order": 13,
       "description": "Simulador interativo de um quarto de apartamento com objetos clicáveis, memórias personalizadas e um chat particular oculto.",
-      "url": "",
+      "url": "https://secretroomid.vercel.app",
       "stack": [
         "Css3",
         "Html5",
@@ -405,19 +405,19 @@
       ],
       "img_pc": "",
       "img_mobile": "",
-      "updated_at": "2026-12-13T00:22:29Z",
+      "updated_at": "2026-12-22T02:51:20Z",
       "updates": [
+        {
+          "message": "Atualizado para versão 26.23: ajuste de escala",
+          "date": "2026-12-22T02:51:19Z"
+        },
+        {
+          "message": "Atualizado para versão 26.22: sprites 4 direções",
+          "date": "2026-12-22T02:42:10Z"
+        },
         {
           "message": "Adcionado mensagem",
           "date": "2026-12-13T00:22:23Z"
-        },
-        {
-          "message": "Realizado correção de bugs",
-          "date": "2026-12-11T21:53:10Z"
-        },
-        {
-          "message": "Realizado alterações de segurança",
-          "date": "2026-12-11T18:57:02Z"
         }
       ]
     },
