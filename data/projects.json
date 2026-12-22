@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:50:54.740837Z",
+  "generated_at": "2026-12-22T13:11:40.569922Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -405,19 +405,19 @@
       ],
       "img_pc": "",
       "img_mobile": "",
-      "updated_at": "2026-12-22T02:51:20Z",
+      "updated_at": "2026-12-22T12:00:52Z",
       "updates": [
         {
-          "message": "Atualizado para versão 26.23: ajuste de escala",
-          "date": "2026-12-22T02:51:19Z"
+          "message": "feat!: lança versão 2.0.0 (SemVer, assets completos, UX/UI e interações solo/multiplayer)",
+          "date": "2026-12-22T12:00:49Z"
         },
         {
-          "message": "Atualizado para versão 26.22: sprites 4 direções",
-          "date": "2026-12-22T02:42:10Z"
+          "message": "Desabilitado modal bloqueante",
+          "date": "2026-12-22T05:07:10Z"
         },
         {
-          "message": "Adcionado mensagem",
-          "date": "2026-12-13T00:22:23Z"
+          "message": "Atualizado para versão 26.24: limpeza de fragmentos magenta nos sprites",
+          "date": "2026-12-22T04:52:04Z"
         }
       ]
     },
