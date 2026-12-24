@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:05:28.607131Z",
+  "generated_at": "2026-12-24T12:57:17.775207Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -405,19 +405,19 @@
       ],
       "img_pc": "",
       "img_mobile": "",
-      "updated_at": "2026-12-23T22:40:13Z",
+      "updated_at": "2026-12-24T12:16:55Z",
       "updates": [
         {
-          "message": "feat: v3.3.1 adiciona assets e img de 23/12/2026",
-          "date": "2026-12-23T22:40:09Z"
+          "message": "feat: v3.5.1 ajusta limites de colisão, mensagens, emblema",
+          "date": "2026-12-24T12:16:53Z"
         },
         {
-          "message": "feat: v3.2.0 adiciona eventos automáticos",
-          "date": "2026-12-23T21:33:34Z"
+          "message": "feat: v3.4.0 adiciona aviso de loading e mais dois locais",
+          "date": "2026-12-24T11:11:41Z"
         },
         {
-          "message": "feat: v3.1.0 sistema automático de datas comemorativas",
-          "date": "2026-12-23T19:42:11Z"
+          "message": "fix: v3.3.2 prioriza link compartilhado",
+          "date": "2026-12-24T10:21:16Z"
         }
       ]
     },
