@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:25:02.130964Z",
+  "generated_at": "2026-12-24T04:05:28.607131Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -405,8 +405,12 @@
       ],
       "img_pc": "",
       "img_mobile": "",
-      "updated_at": "2026-12-23T21:33:36Z",
+      "updated_at": "2026-12-23T22:40:13Z",
       "updates": [
+        {
+          "message": "feat: v3.3.1 adiciona assets e img de 23/12/2026",
+          "date": "2026-12-23T22:40:09Z"
+        },
         {
           "message": "feat: v3.2.0 adiciona eventos automáticos",
           "date": "2026-12-23T21:33:34Z"
@@ -414,10 +418,6 @@
         {
           "message": "feat: v3.1.0 sistema automático de datas comemorativas",
           "date": "2026-12-23T19:42:11Z"
-        },
-        {
-          "message": "fix: v3.0.3 ajusta escala, centralização e retorno",
-          "date": "2026-12-23T18:35:26Z"
         }
       ]
     },
