@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:49:46.381443Z",
+  "generated_at": "2026-12-25T22:18:39.698779Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -20,8 +20,12 @@
       ],
       "img_pc": "./assets/gapp-cc-cme/preview-pc.jpg",
       "img_mobile": "./assets/gapp-cc-cme/preview-mobile.jpg",
-      "updated_at": "2026-12-21T09:38:18Z",
+      "updated_at": "2026-12-25T19:26:24Z",
       "updates": [
+        {
+          "message": "ci: reduzir uso de armazenamento do GitHub Actions",
+          "date": "2026-12-25T19:26:21Z"
+        },
         {
           "message": "fix(copiloto,ux): balanceia DOM da previa na aba Diag, elimina overflow no Dock/Flutuante e trava rolagem interna em tela cheia",
           "date": "2026-12-21T09:38:15Z"
@@ -29,10 +33,6 @@
         {
           "message": "fix(copiloto,ux): refina layout tela cheia das abas Mapa e Diag, restaura botao Limpar e oculta acoes fora de contexto",
           "date": "2026-12-21T08:54:51Z"
-        },
-        {
-          "message": "fix(copiloto,tests): organiza abas Mapa e Diag em 2 colunas na tela cheia, alinha botoes em grade 2x2 e modulariza harness Node",
-          "date": "2026-12-21T08:26:08Z"
         }
       ]
     },
