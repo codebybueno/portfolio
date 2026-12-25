@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:18:39.698779Z",
+  "generated_at": "2026-12-25T23:21:52.111399Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -389,17 +389,49 @@
       ]
     },
     {
+      "slug": "spriteforge",
+      "title": "Spriteforge",
+      "category": "pessoal",
+      "status": "producao",
+      "access": "livre",
+      "order": 13,
+      "description": "Suíte web 100% client-side e PWA offline para game dev 2D (Phaser 3): Chroma-Key inteligente com proteção de matiz, fatiador BFS 8-vizinhos sem corte cego, alinhamento por REF_H e âncora nos pés, retratos circulares 4x, extrusão de tilesets, editor de hitbox e palette swap.",
+      "url": "https://spriteforge.vercel.app",
+      "stack": [
+        "Css",
+        "Gamedev",
+        "Html",
+        "Javascript",
+        "Typescript",
+        "Vite",
+        "Vitest"
+      ],
+      "img_pc": "",
+      "img_mobile": "",
+      "updated_at": "2026-12-25T23:13:37Z",
+      "updates": [
+        {
+          "message": "Atualizado o README.md",
+          "date": "2026-12-25T23:13:37Z"
+        },
+        {
+          "message": "chore(release): v0.3.0 - suíte Phaser 3, Tiles montado, Hitbox, Recolor e PWA",
+          "date": "2026-12-25T23:09:40Z"
+        }
+      ]
+    },
+    {
       "slug": "secret-room",
       "title": "🛋️ Secret Room",
       "category": "pessoal",
       "status": "producao",
       "access": "restrito",
-      "order": 13,
+      "order": 14,
       "description": "Simulador interativo de um quarto de apartamento com objetos clicáveis, memórias personalizadas e um chat particular oculto.",
       "url": "https://secretroomid.vercel.app",
       "stack": [
-        "Css3",
-        "Html5",
+        "Css",
+        "Html",
         "Javascript",
         "Supabase"
       ],
@@ -427,7 +459,7 @@
       "category": "pessoal",
       "status": "producao",
       "access": "livre",
-      "order": 14,
+      "order": 15,
       "description": "Jogo de ação e plataforma 2D em Phaser 3 e Vite, ambientado em um hospital noturno com elementos sobrenaturais, humor brasileiro e mecânicas de logística e combate. Compatível com PC, navegadores e Android (Termux/Acode).",
       "url": "https://thelegendofmadson.vercel.app",
       "stack": [
