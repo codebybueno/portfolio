@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:48:42.132946Z",
+  "generated_at": "2026-12-26T03:49:10.914269Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -441,19 +441,19 @@
       ],
       "img_pc": "./assets/secret-room/preview-pc.jpg",
       "img_mobile": "./assets/secret-room/preview-mobile.jpg",
-      "updated_at": "2026-12-24T12:16:55Z",
+      "updated_at": "2026-12-26T03:27:20Z",
       "updates": [
+        {
+          "message": "fix: v3.6.2 restaura mensagem do modal",
+          "date": "2026-12-26T03:27:18Z"
+        },
+        {
+          "message": "feat: v3.6.1 adiciona 3 ambientes e ajustes visuais e de proporção",
+          "date": "2026-12-26T03:02:03Z"
+        },
         {
           "message": "feat: v3.5.1 ajusta limites de colisão, mensagens, emblema",
           "date": "2026-12-24T12:16:53Z"
-        },
-        {
-          "message": "feat: v3.4.0 adiciona aviso de loading e mais dois locais",
-          "date": "2026-12-24T11:11:41Z"
-        },
-        {
-          "message": "fix: v3.3.2 prioriza link compartilhado",
-          "date": "2026-12-24T10:21:16Z"
         }
       ]
     },
