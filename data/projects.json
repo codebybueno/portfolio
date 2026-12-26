@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:07:11.269429Z",
+  "generated_at": "2026-12-26T21:13:24.789717Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -441,19 +441,19 @@
       ],
       "img_pc": "./assets/canvas-room-lab/preview-pc.jpg",
       "img_mobile": "./assets/canvas-room-lab/preview-mobile.jpg",
-      "updated_at": "2026-12-26T05:41:12Z",
+      "updated_at": "2026-12-26T20:52:52Z",
       "updates": [
         {
-          "message": "chore: adiciona favicon.ico multi-resolucao na raiz",
-          "date": "2026-12-26T05:41:10Z"
+          "message": "fix: v3.8.4 bloqueia selecao no canvas, adiciona confirmacao ao voltar no PWA e ajusta layout/sincronizacao",
+          "date": "2026-12-26T20:52:50Z"
         },
         {
-          "message": "fix: v3.6.5 organiza icones Studio 255 em assets/icons e corrige PWA",
-          "date": "2026-12-26T05:24:27Z"
+          "message": "refactor: v3.8.3 reorganiza modulos em src/ e atualiza pre-cache do service worker",
+          "date": "2026-12-26T15:58:08Z"
         },
         {
-          "message": "chore: v3.6.3 atualiza metadados, manifest e tela inicial para Canvas Room Lab",
-          "date": "2026-12-26T04:20:59Z"
+          "message": "chore: release v3.8.2 Canvas Room Lab",
+          "date": "2026-12-26T14:53:44Z"
         }
       ]
     },
