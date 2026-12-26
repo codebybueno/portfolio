@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:21:52.111399Z",
+  "generated_at": "2026-12-26T01:33:30.233260Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -389,14 +389,14 @@
       ]
     },
     {
-      "slug": "spriteforge",
-      "title": "Spriteforge",
+      "slug": "sprite-forge-ia",
+      "title": "Sprite Forge Ia",
       "category": "pessoal",
       "status": "producao",
       "access": "livre",
       "order": 13,
       "description": "Suíte web 100% client-side e PWA offline para game dev 2D (Phaser 3): Chroma-Key inteligente com proteção de matiz, fatiador BFS 8-vizinhos sem corte cego, alinhamento por REF_H e âncora nos pés, retratos circulares 4x, extrusão de tilesets, editor de hitbox e palette swap.",
-      "url": "https://spriteforge.vercel.app",
+      "url": "https://spriteforgeia.vercel.app",
       "stack": [
         "Css",
         "Gamedev",
@@ -408,15 +408,19 @@
       ],
       "img_pc": "",
       "img_mobile": "",
-      "updated_at": "2026-12-25T23:13:37Z",
+      "updated_at": "2026-12-26T00:54:29Z",
       "updates": [
         {
-          "message": "Atualizado o README.md",
-          "date": "2026-12-25T23:13:37Z"
+          "message": "feat(finish): pixel-art, quantizacao 8-32 cores, outline 1-2px e normal map Light2D (v0.5.0)",
+          "date": "2026-12-26T00:54:27Z"
         },
         {
-          "message": "chore(release): v0.3.0 - suíte Phaser 3, Tiles montado, Hitbox, Recolor e PWA",
-          "date": "2026-12-25T23:09:40Z"
+          "message": "feat(landing): arquitetura multi-pagina com Landing Page em / e estudio em /studio.html (v0.4.0)",
+          "date": "2026-12-26T00:45:54Z"
+        },
+        {
+          "message": "fix(icons): substituir icones e favicon Sprite Forge IA (v0.3.2)",
+          "date": "2026-12-26T00:41:25Z"
         }
       ]
     },
