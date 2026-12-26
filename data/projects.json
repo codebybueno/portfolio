@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:33:30.233260Z",
+  "generated_at": "2026-12-26T01:48:42.132946Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -406,8 +406,8 @@
         "Vite",
         "Vitest"
       ],
-      "img_pc": "",
-      "img_mobile": "",
+      "img_pc": "./assets/sprite-forge-ia/preview-pc.jpg",
+      "img_mobile": "./assets/sprite-forge-ia/preview-mobile.jpg",
       "updated_at": "2026-12-26T00:54:29Z",
       "updates": [
         {
@@ -439,8 +439,8 @@
         "Javascript",
         "Supabase"
       ],
-      "img_pc": "",
-      "img_mobile": "",
+      "img_pc": "./assets/secret-room/preview-pc.jpg",
+      "img_mobile": "./assets/secret-room/preview-mobile.jpg",
       "updated_at": "2026-12-24T12:16:55Z",
       "updates": [
         {
