@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:55:44.987962Z",
+  "generated_at": "2026-12-26T12:07:11.269429Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -408,19 +408,19 @@
       ],
       "img_pc": "./assets/sprite-forge-ia/preview-pc.jpg",
       "img_mobile": "./assets/sprite-forge-ia/preview-mobile.jpg",
-      "updated_at": "2026-12-26T00:54:29Z",
+      "updated_at": "2026-12-26T05:57:12Z",
       "updates": [
+        {
+          "message": "feat(sideview): mapas 2D laterais estilo Castlevania/Blasphemous, tileset gotico e fix quickbar (v0.7.0)",
+          "date": "2026-12-26T05:57:10Z"
+        },
+        {
+          "message": "feat(sandbox): modo testar heroi no mapa com colisao Walls e D-pad mobile (v0.6.0)",
+          "date": "2026-12-26T05:51:14Z"
+        },
         {
           "message": "feat(finish): pixel-art, quantizacao 8-32 cores, outline 1-2px e normal map Light2D (v0.5.0)",
           "date": "2026-12-26T00:54:27Z"
-        },
-        {
-          "message": "feat(landing): arquitetura multi-pagina com Landing Page em / e estudio em /studio.html (v0.4.0)",
-          "date": "2026-12-26T00:45:54Z"
-        },
-        {
-          "message": "fix(icons): substituir icones e favicon Sprite Forge IA (v0.3.2)",
-          "date": "2026-12-26T00:41:25Z"
         }
       ]
     },
@@ -441,19 +441,19 @@
       ],
       "img_pc": "./assets/canvas-room-lab/preview-pc.jpg",
       "img_mobile": "./assets/canvas-room-lab/preview-mobile.jpg",
-      "updated_at": "2026-12-26T04:21:01Z",
+      "updated_at": "2026-12-26T05:41:12Z",
       "updates": [
+        {
+          "message": "chore: adiciona favicon.ico multi-resolucao na raiz",
+          "date": "2026-12-26T05:41:10Z"
+        },
+        {
+          "message": "fix: v3.6.5 organiza icones Studio 255 em assets/icons e corrige PWA",
+          "date": "2026-12-26T05:24:27Z"
+        },
         {
           "message": "chore: v3.6.3 atualiza metadados, manifest e tela inicial para Canvas Room Lab",
           "date": "2026-12-26T04:20:59Z"
-        },
-        {
-          "message": "fix: v3.6.2 restaura mensagem do modal",
-          "date": "2026-12-26T03:27:18Z"
-        },
-        {
-          "message": "feat: v3.6.1 adiciona 3 ambientes e ajustes visuais e de proporção",
-          "date": "2026-12-26T03:02:03Z"
         }
       ]
     },
