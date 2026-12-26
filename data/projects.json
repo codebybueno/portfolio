@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:25:17.312452Z",
+  "generated_at": "2026-12-26T04:41:44.331806Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -439,8 +439,8 @@
         "Javascript",
         "Supabase"
       ],
-      "img_pc": "",
-      "img_mobile": "",
+      "img_pc": "./assets/canvas-room-lab/preview-pc.jpg",
+      "img_mobile": "./assets/canvas-room-lab/preview-mobile.jpg",
       "updated_at": "2026-12-26T04:21:01Z",
       "updates": [
         {
