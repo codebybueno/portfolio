@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T03:49:10.914269Z",
+  "generated_at": "2026-12-26T04:25:17.312452Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -425,13 +425,13 @@
       ]
     },
     {
-      "slug": "secret-room",
-      "title": "🛋️ Secret Room",
+      "slug": "canvas-room-lab",
+      "title": "Canvas Room Lab",
       "category": "pessoal",
       "status": "producao",
       "access": "restrito",
       "order": 14,
-      "description": "Simulador interativo de um quarto de apartamento com objetos clicáveis, memórias personalizadas e um chat particular oculto.",
+      "description": "Protótipo responsivo de ambiente 2D interativo em HTML5 Canvas com controle de iluminação e navegação por clique/toque.",
       "url": "https://secretroomid.vercel.app",
       "stack": [
         "Css",
@@ -439,10 +439,14 @@
         "Javascript",
         "Supabase"
       ],
-      "img_pc": "./assets/secret-room/preview-pc.jpg",
-      "img_mobile": "./assets/secret-room/preview-mobile.jpg",
-      "updated_at": "2026-12-26T03:27:20Z",
+      "img_pc": "",
+      "img_mobile": "",
+      "updated_at": "2026-12-26T04:21:01Z",
       "updates": [
+        {
+          "message": "chore: v3.6.3 atualiza metadados, manifest e tela inicial para Canvas Room Lab",
+          "date": "2026-12-26T04:20:59Z"
+        },
         {
           "message": "fix: v3.6.2 restaura mensagem do modal",
           "date": "2026-12-26T03:27:18Z"
@@ -450,10 +454,6 @@
         {
           "message": "feat: v3.6.1 adiciona 3 ambientes e ajustes visuais e de proporção",
           "date": "2026-12-26T03:02:03Z"
-        },
-        {
-          "message": "feat: v3.5.1 ajusta limites de colisão, mensagens, emblema",
-          "date": "2026-12-24T12:16:53Z"
         }
       ]
     },
