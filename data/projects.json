@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:41:44.331806Z",
+  "generated_at": "2026-12-26T04:55:44.987962Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -432,7 +432,7 @@
       "access": "restrito",
       "order": 14,
       "description": "Protótipo responsivo de ambiente 2D interativo em HTML5 Canvas com controle de iluminação e navegação por clique/toque.",
-      "url": "https://secretroomid.vercel.app",
+      "url": "https://canvasroomlab.vercel.app",
       "stack": [
         "Css",
         "Html",
