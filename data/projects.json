@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T03:24:15.789941Z",
+  "generated_at": "2026-12-27T12:17:11.459526Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -441,8 +441,12 @@
       ],
       "img_pc": "./assets/canvas-room-lab/preview-pc.jpg",
       "img_mobile": "./assets/canvas-room-lab/preview-mobile.jpg",
-      "updated_at": "2026-12-27T02:52:37Z",
+      "updated_at": "2026-12-27T12:10:09Z",
       "updates": [
+        {
+          "message": "feat: v3.8.7 adiciona suporte opcional a sprites no canvas demo com fallback vetorial",
+          "date": "2026-12-27T12:10:07Z"
+        },
         {
           "message": "fix: v3.8.6 calibra proporcoes no canvas demo, libera eventos sob o HUD e ajusta atalhos flutuantes",
           "date": "2026-12-27T02:52:35Z"
@@ -450,10 +454,6 @@
         {
           "message": "fix: v3.8.5 remove controle redundante no HUD e ajusta acoes contextuais da barra inferior",
           "date": "2026-12-26T21:21:27Z"
-        },
-        {
-          "message": "fix: v3.8.4 bloqueia selecao no canvas, adiciona confirmacao ao voltar no PWA e ajusta layout/sincronizacao",
-          "date": "2026-12-26T20:52:50Z"
         }
       ]
     },
