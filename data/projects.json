@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:50:28.131214Z",
+  "generated_at": "2026-12-27T21:41:35.837486Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -441,19 +441,19 @@
       ],
       "img_pc": "./assets/canvas-room-lab/preview-pc.jpg",
       "img_mobile": "./assets/canvas-room-lab/preview-mobile.jpg",
-      "updated_at": "2026-12-27T12:10:09Z",
+      "updated_at": "2026-12-27T20:58:17Z",
       "updates": [
+        {
+          "message": "refactor: v3.8.9 refina UX/UI de dialogos, consolida catalogo de assets e flexibiliza arquivos de dados",
+          "date": "2026-12-27T20:58:15Z"
+        },
+        {
+          "message": "refactor: v3.8.8 centraliza configuracao de dialogos, adiciona aviso do modo demonstracao e remove arquivo legado",
+          "date": "2026-12-27T20:39:19Z"
+        },
         {
           "message": "feat: v3.8.7 adiciona suporte opcional a sprites no canvas demo com fallback vetorial",
           "date": "2026-12-27T12:10:07Z"
-        },
-        {
-          "message": "fix: v3.8.6 calibra proporcoes no canvas demo, libera eventos sob o HUD e ajusta atalhos flutuantes",
-          "date": "2026-12-27T02:52:35Z"
-        },
-        {
-          "message": "fix: v3.8.5 remove controle redundante no HUD e ajusta acoes contextuais da barra inferior",
-          "date": "2026-12-26T21:21:27Z"
         }
       ]
     },
