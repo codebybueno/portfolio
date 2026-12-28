@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:41:35.837486Z",
+  "generated_at": "2026-12-28T03:53:16.132392Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -441,19 +441,19 @@
       ],
       "img_pc": "./assets/canvas-room-lab/preview-pc.jpg",
       "img_mobile": "./assets/canvas-room-lab/preview-mobile.jpg",
-      "updated_at": "2026-12-27T20:58:17Z",
+      "updated_at": "2026-12-28T00:05:07Z",
       "updates": [
+        {
+          "message": "fix: v3.8.11 padroniza cabecalhos de dialogos, ajusta profundidade de camadas no canvas e remove arquivo estatico sem uso",
+          "date": "2026-12-28T00:05:05Z"
+        },
+        {
+          "message": "chore: v3.8.10 remove scripts obsoletos da raiz e padroniza comentarios nos estilos e modulos iniciais",
+          "date": "2026-12-27T23:36:23Z"
+        },
         {
           "message": "refactor: v3.8.9 refina UX/UI de dialogos, consolida catalogo de assets e flexibiliza arquivos de dados",
           "date": "2026-12-27T20:58:15Z"
-        },
-        {
-          "message": "refactor: v3.8.8 centraliza configuracao de dialogos, adiciona aviso do modo demonstracao e remove arquivo legado",
-          "date": "2026-12-27T20:39:19Z"
-        },
-        {
-          "message": "feat: v3.8.7 adiciona suporte opcional a sprites no canvas demo com fallback vetorial",
-          "date": "2026-12-27T12:10:07Z"
         }
       ]
     },
