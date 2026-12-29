@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:05:38.383446Z",
+  "generated_at": "2026-12-29T01:22:30.487939Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -408,19 +408,19 @@
       ],
       "img_pc": "./assets/sprite-forge-ia/preview-pc.jpg",
       "img_mobile": "./assets/sprite-forge-ia/preview-mobile.jpg",
-      "updated_at": "2026-12-26T05:57:12Z",
+      "updated_at": "2026-12-28T17:04:43Z",
       "updates": [
         {
-          "message": "feat(sideview): mapas 2D laterais estilo Castlevania/Blasphemous, tileset gotico e fix quickbar (v0.7.0)",
-          "date": "2026-12-26T05:57:10Z"
+          "message": "fix(animator): corrigir perna transparente, linhas de juntas/membros arrastaveis, joelhos e bracos (v0.9.2)",
+          "date": "2026-12-28T17:04:42Z"
         },
         {
-          "message": "feat(sandbox): modo testar heroi no mapa com colisao Walls e D-pad mobile (v0.6.0)",
-          "date": "2026-12-26T05:51:14Z"
+          "message": "fix(animator): mascara arredondada nas ancas, deteccao 1-2 pernas, cintura 62% e sincronia timeline (v0.9.1)",
+          "date": "2026-12-28T16:57:04Z"
         },
         {
-          "message": "feat(finish): pixel-art, quantizacao 8-32 cores, outline 1-2px e normal map Light2D (v0.5.0)",
-          "date": "2026-12-26T00:54:27Z"
+          "message": "feat(animator): auto-animador 2D a partir da Ficha Ancora + guia hibrido IA (v0.9.0)",
+          "date": "2026-12-28T16:48:45Z"
         }
       ]
     },
@@ -441,8 +441,12 @@
       ],
       "img_pc": "./assets/canvas-room-lab/preview-pc.jpg",
       "img_mobile": "./assets/canvas-room-lab/preview-mobile.jpg",
-      "updated_at": "2026-12-28T00:05:07Z",
+      "updated_at": "2026-12-28T21:55:30Z",
       "updates": [
+        {
+          "message": "fix: v3.8.12 ajusta recorte de camada em mobiliario e remove selo redundante em dialogos",
+          "date": "2026-12-28T21:55:29Z"
+        },
         {
           "message": "fix: v3.8.11 padroniza cabecalhos de dialogos, ajusta profundidade de camadas no canvas e remove arquivo estatico sem uso",
           "date": "2026-12-28T00:05:05Z"
@@ -450,10 +454,6 @@
         {
           "message": "chore: v3.8.10 remove scripts obsoletos da raiz e padroniza comentarios nos estilos e modulos iniciais",
           "date": "2026-12-27T23:36:23Z"
-        },
-        {
-          "message": "refactor: v3.8.9 refina UX/UI de dialogos, consolida catalogo de assets e flexibiliza arquivos de dados",
-          "date": "2026-12-27T20:58:15Z"
         }
       ]
     },
