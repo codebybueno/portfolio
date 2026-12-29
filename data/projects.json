@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:22:30.487939Z",
+  "generated_at": "2026-12-29T14:13:21.640938Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -478,8 +478,12 @@
       ],
       "img_pc": "./assets/the-legend-of-madson/preview-pc.jpg",
       "img_mobile": "./assets/the-legend-of-madson/preview-mobile.jpg",
-      "updated_at": "2026-12-23T18:21:41Z",
+      "updated_at": "2026-12-29T13:31:43Z",
       "updates": [
+        {
+          "message": "feat(heroes): integra Fuleira Modo Funk e Bueno Arcano HD e conclui 10/10 spritesheets jogaveis em 32-bit HD",
+          "date": "2026-12-29T13:31:31Z"
+        },
         {
           "message": "feat(rr): integra spritesheet HD RR Hormonal (13 animacoes, escala 0.54, summon e transformacao)",
           "date": "2026-12-23T18:21:32Z"
@@ -487,10 +491,6 @@
         {
           "message": "feat(dblack): integra spritesheet HD D'Black Exterminador (13 animacoes, escala 0.54, summon e transformacao)",
           "date": "2026-12-23T17:51:10Z"
-        },
-        {
-          "message": "feat(vfx,ui): integra sprites HD de golpes carregados/impacto, boombox da Fuleira, icone do Radio CME e ajusta tags dos aliados",
-          "date": "2026-12-23T17:16:24Z"
         }
       ]
     }
