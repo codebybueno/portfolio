@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:26:40.725613Z",
+  "generated_at": "2026-12-30T13:42:56.021258Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -475,8 +475,8 @@
         "Pwa App",
         "Vite"
       ],
-      "img_pc": "",
-      "img_mobile": "",
+      "img_pc": "./assets/ashes-of-remorse/preview-pc.jpg",
+      "img_mobile": "./assets/ashes-of-remorse/preview-mobile.jpg",
       "updated_at": "2026-12-30T13:22:15Z",
       "updates": [
         {
