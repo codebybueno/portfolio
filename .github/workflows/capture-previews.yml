@@ -18,6 +18,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: portfolio-main-write
+  cancel-in-progress: false
+
 jobs:
   capture:
     runs-on: ubuntu-latest
@@ -51,6 +55,7 @@ jobs:
           if [[ -n $(git status --porcelain assets/ data/projects.json) ]]; then
             git add assets/ data/projects.json
             git commit -m "chore: atualiza prévias automáticas PC e Mobile"
+            git pull --rebase origin main
             git push
           else
             echo "Nenhuma imagem nova gerada."

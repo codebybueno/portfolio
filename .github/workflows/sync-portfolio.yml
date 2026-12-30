@@ -10,6 +10,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: portfolio-main-write
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
@@ -36,6 +40,7 @@ jobs:
           if [[ -n $(git status --porcelain data/projects.json assets/) ]]; then
             git add -A data/projects.json assets/
             git commit -m "chore: sincroniza projetos e prévias automaticamente"
+            git pull --rebase origin main
             git push
           else
             echo "Nenhuma alteração detectada."
