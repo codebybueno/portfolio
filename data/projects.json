@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:42:56.021258Z",
+  "generated_at": "2026-12-30T23:51:16.284074Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -477,19 +477,19 @@
       ],
       "img_pc": "./assets/ashes-of-remorse/preview-pc.jpg",
       "img_mobile": "./assets/ashes-of-remorse/preview-mobile.jpg",
-      "updated_at": "2026-12-30T13:22:15Z",
+      "updated_at": "2026-12-30T23:13:27Z",
       "updates": [
         {
-          "message": "fix(pwa): enable immersive fullscreen mode and keep fullscreen button visible until active",
-          "date": "2026-12-30T13:22:13Z"
+          "message": "fix(ui): fill 100% HUD health bar and show full cathedral horizon on desktop v0.2.4",
+          "date": "2026-12-30T23:13:24Z"
         },
         {
-          "message": "chore(pwa): shorten app name for home screen",
-          "date": "2026-12-30T13:15:05Z"
+          "message": "fix(ui): center HUD bars in prologue and act1 and fix desktop landing cathedral framing v0.2.3",
+          "date": "2026-12-30T23:08:34Z"
         },
         {
-          "message": "feat(prologue): add bilingual playable prologue and PWA v0.1.0",
-          "date": "2026-12-30T12:58:46Z"
+          "message": "fix(ui): unify HUD across prologue and act1, remove magenta on landing page, refine moonlight and props v0.2.2",
+          "date": "2026-12-30T23:01:51Z"
         }
       ]
     },
