@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:40:39.540674Z",
+  "generated_at": "2026-12-31T22:57:27.088504Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -477,19 +477,19 @@
       ],
       "img_pc": "./assets/ashes-of-remorse/preview-pc.jpg",
       "img_mobile": "./assets/ashes-of-remorse/preview-mobile.jpg",
-      "updated_at": "2026-12-31T10:30:53Z",
+      "updated_at": "2026-12-31T22:35:41Z",
       "updates": [
         {
-          "message": "feat(polish): add PWA exit guard, dark boss audio overhaul and screen attack VFX v0.3.1",
-          "date": "2026-12-31T10:30:50Z"
+          "message": "fix(audio): mute and suspend all audio globally on pause, background minimize and AdMob video",
+          "date": "2026-12-31T22:35:38Z"
         },
         {
-          "message": "feat(assets): add boss_echo sprite sheet for The Echo of the Empty House",
-          "date": "2026-12-31T09:49:07Z"
+          "message": "fix(ci): rewrite patch-capacitor-android.mjs cleanly to fix AdMob meta-data syntax error",
+          "date": "2026-12-31T22:15:07Z"
         },
         {
-          "message": "feat(boss): add The Echo of the Empty House boss fight and Cracked Hourglass slow-motion v0.3.0",
-          "date": "2026-12-31T09:46:40Z"
+          "message": "feat(monetization): add optional AdMob rewarded videos for boss revive and post-demo developer support (v0.5.1)",
+          "date": "2026-12-31T22:10:41Z"
         }
       ]
     },
