@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:19:05.719237Z",
+  "generated_at": "2026-12-31T13:40:39.540674Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -477,19 +477,19 @@
       ],
       "img_pc": "./assets/ashes-of-remorse/preview-pc.jpg",
       "img_mobile": "./assets/ashes-of-remorse/preview-mobile.jpg",
-      "updated_at": "2026-12-30T23:13:27Z",
+      "updated_at": "2026-12-31T10:30:53Z",
       "updates": [
         {
-          "message": "fix(ui): fill 100% HUD health bar and show full cathedral horizon on desktop v0.2.4",
-          "date": "2026-12-30T23:13:24Z"
+          "message": "feat(polish): add PWA exit guard, dark boss audio overhaul and screen attack VFX v0.3.1",
+          "date": "2026-12-31T10:30:50Z"
         },
         {
-          "message": "fix(ui): center HUD bars in prologue and act1 and fix desktop landing cathedral framing v0.2.3",
-          "date": "2026-12-30T23:08:34Z"
+          "message": "feat(assets): add boss_echo sprite sheet for The Echo of the Empty House",
+          "date": "2026-12-31T09:49:07Z"
         },
         {
-          "message": "fix(ui): unify HUD across prologue and act1, remove magenta on landing page, refine moonlight and props v0.2.2",
-          "date": "2026-12-30T23:01:51Z"
+          "message": "feat(boss): add The Echo of the Empty House boss fight and Cracked Hourglass slow-motion v0.3.0",
+          "date": "2026-12-31T09:46:40Z"
         }
       ]
     },
@@ -514,8 +514,12 @@
       ],
       "img_pc": "./assets/the-legend-of-madson/preview-pc.jpg",
       "img_mobile": "./assets/the-legend-of-madson/preview-mobile.jpg",
-      "updated_at": "2026-12-31T02:07:47Z",
+      "updated_at": "2026-12-31T09:33:54Z",
       "updates": [
+        {
+          "message": "fix(landing): alinha 3 CTAs do hero em 1 linha, fecha dobra desktop e unifica capsula da navbar",
+          "date": "2026-12-31T09:33:52Z"
+        },
         {
           "message": "fix(landing): corrige sobreposicao no topo mobile, alinha navbar em 1 linha no desktop e equaliza botoes do hero",
           "date": "2026-12-31T02:07:45Z"
@@ -523,10 +527,6 @@
         {
           "message": "style(landing): refina botoes do topo e corrige grades simetricas no desktop (5 herois e 4 chefes)",
           "date": "2026-12-31T02:00:43Z"
-        },
-        {
-          "message": "feat(landing,pwa): cria Landing Page oficial com lore/herois/chefes e abre PWA instalado direto no jogo",
-          "date": "2026-12-31T00:16:57Z"
         }
       ]
     }
