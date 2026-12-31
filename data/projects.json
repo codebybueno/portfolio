@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:07:45.389276Z",
+  "generated_at": "2026-12-31T00:22:22.938141Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -514,19 +514,19 @@
       ],
       "img_pc": "./assets/the-legend-of-madson/preview-pc.jpg",
       "img_mobile": "./assets/the-legend-of-madson/preview-mobile.jpg",
-      "updated_at": "2026-12-29T13:31:43Z",
+      "updated_at": "2026-12-31T00:17:00Z",
       "updates": [
+        {
+          "message": "feat(landing,pwa): cria Landing Page oficial com lore/herois/chefes e abre PWA instalado direto no jogo",
+          "date": "2026-12-31T00:16:57Z"
+        },
+        {
+          "message": "fix(combat,bosses): corrige hitstun/knockback de inimigos, elimina travamentos nos chefes e adiciona espacamento anti-sobreposicao",
+          "date": "2026-12-31T00:11:39Z"
+        },
         {
           "message": "feat(heroes): integra Fuleira Modo Funk e Bueno Arcano HD e conclui 10/10 spritesheets jogaveis em 32-bit HD",
           "date": "2026-12-29T13:31:31Z"
-        },
-        {
-          "message": "feat(rr): integra spritesheet HD RR Hormonal (13 animacoes, escala 0.54, summon e transformacao)",
-          "date": "2026-12-23T18:21:32Z"
-        },
-        {
-          "message": "feat(dblack): integra spritesheet HD D'Black Exterminador (13 animacoes, escala 0.54, summon e transformacao)",
-          "date": "2026-12-23T17:51:10Z"
         }
       ]
     }
