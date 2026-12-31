@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:38:55.366705Z",
+  "generated_at": "2026-12-31T02:04:18.630599Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -514,8 +514,12 @@
       ],
       "img_pc": "./assets/the-legend-of-madson/preview-pc.jpg",
       "img_mobile": "./assets/the-legend-of-madson/preview-mobile.jpg",
-      "updated_at": "2026-12-31T00:17:00Z",
+      "updated_at": "2026-12-31T02:00:45Z",
       "updates": [
+        {
+          "message": "style(landing): refina botoes do topo e corrige grades simetricas no desktop (5 herois e 4 chefes)",
+          "date": "2026-12-31T02:00:43Z"
+        },
         {
           "message": "feat(landing,pwa): cria Landing Page oficial com lore/herois/chefes e abre PWA instalado direto no jogo",
           "date": "2026-12-31T00:16:57Z"
@@ -523,10 +527,6 @@
         {
           "message": "fix(combat,bosses): corrige hitstun/knockback de inimigos, elimina travamentos nos chefes e adiciona espacamento anti-sobreposicao",
           "date": "2026-12-31T00:11:39Z"
-        },
-        {
-          "message": "feat(heroes): integra Fuleira Modo Funk e Bueno Arcano HD e conclui 10/10 spritesheets jogaveis em 32-bit HD",
-          "date": "2026-12-29T13:31:31Z"
         }
       ]
     }
