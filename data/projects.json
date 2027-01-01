@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:10:26.348796Z",
+  "generated_at": "2027-01-01T23:00:13.647486Z",
   "projects": [
     {
       "slug": "gapp-cc-cme",
@@ -441,19 +441,19 @@
       ],
       "img_pc": "./assets/canvas-room-lab/preview-pc.jpg",
       "img_mobile": "./assets/canvas-room-lab/preview-mobile.jpg",
-      "updated_at": "2026-12-28T21:55:30Z",
+      "updated_at": "2027-01-01T22:32:21Z",
       "updates": [
+        {
+          "message": "feat: v3.8.14 redesenha reprodutor de audio com barra de progresso e adiciona legendas a playlist",
+          "date": "2027-01-01T22:32:19Z"
+        },
+        {
+          "message": "feat: v3.8.13 adiciona suporte a legenda na playlist, refina cartoes de leitura e aplica ancoragem lateral na barra de acoes",
+          "date": "2027-01-01T22:22:10Z"
+        },
         {
           "message": "fix: v3.8.12 ajusta recorte de camada em mobiliario e remove selo redundante em dialogos",
           "date": "2026-12-28T21:55:29Z"
-        },
-        {
-          "message": "fix: v3.8.11 padroniza cabecalhos de dialogos, ajusta profundidade de camadas no canvas e remove arquivo estatico sem uso",
-          "date": "2026-12-28T00:05:05Z"
-        },
-        {
-          "message": "chore: v3.8.10 remove scripts obsoletos da raiz e padroniza comentarios nos estilos e modulos iniciais",
-          "date": "2026-12-27T23:36:23Z"
         }
       ]
     },
@@ -477,8 +477,12 @@
       ],
       "img_pc": "./assets/ashes-of-remorse/preview-pc.jpg",
       "img_mobile": "./assets/ashes-of-remorse/preview-mobile.jpg",
-      "updated_at": "2027-01-01T02:03:54Z",
+      "updated_at": "2027-01-01T18:52:09Z",
       "updates": [
+        {
+          "message": "feat(v0.5.2): corrige travamentos no chefe, adiciona 6 animacoes do Afer, errorGuard e melhorias de UI",
+          "date": "2027-01-01T18:51:42Z"
+        },
         {
           "message": "fix(android): inject signingConfig into buildTypes.release instead of signingConfigs.release",
           "date": "2027-01-01T02:03:51Z"
@@ -486,10 +490,6 @@
         {
           "message": "fix(audio): mute and suspend all audio globally on pause, background minimize and AdMob video",
           "date": "2026-12-31T22:35:38Z"
-        },
-        {
-          "message": "fix(ci): rewrite patch-capacitor-android.mjs cleanly to fix AdMob meta-data syntax error",
-          "date": "2026-12-31T22:15:07Z"
         }
       ]
     },
